@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T14:18:48.522266+00:00",
+  "timestamp": "2026-12-20T19:13:59.116988+00:00",
   "count": 127,
   "listings": [
     {
@@ -754,42 +754,43 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/12661047"
     },
     {
-      "id": 12715365,
+      "id": 12661047,
       "make": "MASERATI",
       "model": "GRECALE",
-      "versionFullName": "GRECALE 2.0 MHEV MODENA MY25 330PS",
+      "versionFullName": "GRECALE 2.0 MHEV MODENA 330PS",
       "firstRegistrationYear": 2024,
-      "mileage": 33000,
+      "mileage": 35000,
       "price": 66000.0,
       "horsePower": 330,
       "transmissionType": "automatic",
       "conditionType": "used",
-      "createdDate": "2025-08-29T08:40:53.628Z",
+      "createdDate": "2025-08-07T09:17:58.161Z",
       "seller": {
         "id": 105,
         "name": "B.I. Collection BS AG",
         "city": "Reinach BL",
         "zipCode": "4153"
       },
-      "imageKey": "listing/365/12715365/1387840166.jpg",
+      "imageKey": "listing/47/12661047/800645559.jpg",
       "imageKeys": [
-        "listing/365/12715365/1387840166.jpg",
-        "listing/365/12715365/488267308.jpg",
-        "listing/365/12715365/582361407.jpg",
-        "listing/365/12715365/32770939.jpg",
-        "listing/365/12715365/1083494060.jpg",
-        "listing/365/12715365/1991888284.jpg",
-        "listing/365/12715365/1296218083.jpg",
-        "listing/365/12715365/1638666922.jpg",
-        "listing/365/12715365/668488296.jpg",
-        "listing/365/12715365/1322447799.jpg",
-        "listing/365/12715365/570978465.jpg",
-        "listing/365/12715365/723630535.jpg",
-        "listing/365/12715365/293980206.jpg",
-        "listing/365/12715365/1015383482.jpg",
-        "listing/365/12715365/332335704.jpg"
+        "listing/47/12661047/800645559.jpg",
+        "listing/47/12661047/1243804879.jpg",
+        "listing/47/12661047/1909782638.jpg",
+        "listing/47/12661047/349389267.jpg",
+        "listing/47/12661047/1928359006.jpg",
+        "listing/47/12661047/21059009.jpg",
+        "listing/47/12661047/1069140796.jpg",
+        "listing/47/12661047/2092435711.jpg",
+        "listing/47/12661047/1387360039.jpg",
+        "listing/47/12661047/781433112.jpg",
+        "listing/47/12661047/722646548.jpg",
+        "listing/47/12661047/1441105114.jpg",
+        "listing/47/12661047/1288090976.jpg",
+        "listing/47/12661047/1850496184.jpg",
+        "listing/47/12661047/1692766782.jpg",
+        "listing/47/12661047/1323893043.jpg"
       ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/12715365"
+      "listingUrl": "https://www.autoscout24.ch/de/d/12661047"
     },
     {
       "id": 20963001,
@@ -829,44 +830,6 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/20963001"
     },
     {
-      "id": 21025345,
-      "make": "MERCEDES-BENZ",
-      "model": "GLC 300",
-      "versionFullName": "GLC 300 de 4Matic 9G-Tronic",
-      "firstRegistrationYear": 2025,
-      "mileage": 21700,
-      "price": 69900.0,
-      "horsePower": 335,
-      "transmissionType": "automatic",
-      "conditionType": "used",
-      "createdDate": "2026-11-26T16:03:10.096Z",
-      "seller": {
-        "id": 60812,
-        "name": "B.I. Collection BE AG",
-        "city": "Feutersoey",
-        "zipCode": "3784"
-      },
-      "imageKey": "listing/345/21025345/500231763.jpg",
-      "imageKeys": [
-        "listing/345/21025345/500231763.jpg",
-        "listing/345/21025345/756144376.jpg",
-        "listing/345/21025345/2085937416.jpg",
-        "listing/345/21025345/856330959.jpg",
-        "listing/345/21025345/1366975180.jpg",
-        "listing/345/21025345/1427037805.jpg",
-        "listing/345/21025345/1297481468.jpg",
-        "listing/345/21025345/798276284.jpg",
-        "listing/345/21025345/1168545425.jpg",
-        "listing/345/21025345/1910523330.jpg",
-        "listing/345/21025345/1185094019.jpg",
-        "listing/345/21025345/70096357.jpg",
-        "listing/345/21025345/1562493416.jpg",
-        "listing/345/21025345/1121335967.jpg",
-        "listing/345/21025345/360971403.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/21025345"
-    },
-    {
       "id": 20787071,
       "make": "MERCEDES-BENZ",
       "model": "CLA 220",
@@ -904,6 +867,44 @@
         "listing/71/20787071/1113570180.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/20787071"
+    },
+    {
+      "id": 21025345,
+      "make": "MERCEDES-BENZ",
+      "model": "GLC 300",
+      "versionFullName": "GLC 300 de 4Matic 9G-Tronic",
+      "firstRegistrationYear": 2025,
+      "mileage": 21700,
+      "price": 69900.0,
+      "horsePower": 335,
+      "transmissionType": "automatic",
+      "conditionType": "used",
+      "createdDate": "2026-11-26T16:03:10.096Z",
+      "seller": {
+        "id": 60812,
+        "name": "B.I. Collection BE AG",
+        "city": "Feutersoey",
+        "zipCode": "3784"
+      },
+      "imageKey": "listing/345/21025345/500231763.jpg",
+      "imageKeys": [
+        "listing/345/21025345/500231763.jpg",
+        "listing/345/21025345/756144376.jpg",
+        "listing/345/21025345/2085937416.jpg",
+        "listing/345/21025345/856330959.jpg",
+        "listing/345/21025345/1366975180.jpg",
+        "listing/345/21025345/1427037805.jpg",
+        "listing/345/21025345/1297481468.jpg",
+        "listing/345/21025345/798276284.jpg",
+        "listing/345/21025345/1168545425.jpg",
+        "listing/345/21025345/1910523330.jpg",
+        "listing/345/21025345/1185094019.jpg",
+        "listing/345/21025345/70096357.jpg",
+        "listing/345/21025345/1562493416.jpg",
+        "listing/345/21025345/1121335967.jpg",
+        "listing/345/21025345/360971403.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/21025345"
     },
     {
       "id": 20524652,
@@ -3591,6 +3592,44 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/21003530"
     },
     {
+      "id": 20966643,
+      "make": "PORSCHE",
+      "model": "911",
+      "versionFullName": "911 Carrera GT3 Touring",
+      "firstRegistrationYear": 2025,
+      "mileage": 2120,
+      "price": 229911.0,
+      "horsePower": 510,
+      "transmissionType": "manual",
+      "conditionType": "used",
+      "createdDate": "2026-11-05T12:46:11.249Z",
+      "seller": {
+        "id": 60812,
+        "name": "B.I. Collection BE AG",
+        "city": "Feutersoey",
+        "zipCode": "3784"
+      },
+      "imageKey": "listing/643/20966643/1490612634.jpg",
+      "imageKeys": [
+        "listing/643/20966643/1490612634.jpg",
+        "listing/643/20966643/1570660310.jpg",
+        "listing/643/20966643/953779846.jpg",
+        "listing/643/20966643/1002961459.jpg",
+        "listing/643/20966643/699486715.jpg",
+        "listing/643/20966643/150923126.jpg",
+        "listing/643/20966643/197010266.jpg",
+        "listing/643/20966643/814166000.jpg",
+        "listing/643/20966643/863281633.jpg",
+        "listing/643/20966643/1473404145.jpg",
+        "listing/643/20966643/118714720.jpg",
+        "listing/643/20966643/1749425592.jpg",
+        "listing/643/20966643/118266570.jpg",
+        "listing/643/20966643/263102402.jpg",
+        "listing/643/20966643/1309310870.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/20966643"
+    },
+    {
       "id": 12541930,
       "make": "PORSCHE",
       "model": "718/BOXSTER/CAYMAN",
@@ -3635,44 +3674,6 @@
         "listing/930/12541930/2098603693.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/12541930"
-    },
-    {
-      "id": 20966643,
-      "make": "PORSCHE",
-      "model": "911",
-      "versionFullName": "911 Carrera GT3 Touring",
-      "firstRegistrationYear": 2025,
-      "mileage": 2120,
-      "price": 229911.0,
-      "horsePower": 510,
-      "transmissionType": "manual",
-      "conditionType": "used",
-      "createdDate": "2026-11-05T12:46:11.249Z",
-      "seller": {
-        "id": 60812,
-        "name": "B.I. Collection BE AG",
-        "city": "Feutersoey",
-        "zipCode": "3784"
-      },
-      "imageKey": "listing/643/20966643/1490612634.jpg",
-      "imageKeys": [
-        "listing/643/20966643/1490612634.jpg",
-        "listing/643/20966643/1570660310.jpg",
-        "listing/643/20966643/953779846.jpg",
-        "listing/643/20966643/1002961459.jpg",
-        "listing/643/20966643/699486715.jpg",
-        "listing/643/20966643/150923126.jpg",
-        "listing/643/20966643/197010266.jpg",
-        "listing/643/20966643/814166000.jpg",
-        "listing/643/20966643/863281633.jpg",
-        "listing/643/20966643/1473404145.jpg",
-        "listing/643/20966643/118714720.jpg",
-        "listing/643/20966643/1749425592.jpg",
-        "listing/643/20966643/118266570.jpg",
-        "listing/643/20966643/263102402.jpg",
-        "listing/643/20966643/1309310870.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20966643"
     },
     {
       "id": 20499931,
