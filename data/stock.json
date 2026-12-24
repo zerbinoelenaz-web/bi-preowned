@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T10:03:20.899394+00:00",
+  "timestamp": "2026-12-24T17:38:00.876605+00:00",
   "count": 124,
   "listings": [
     {
@@ -190,39 +190,6 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/11168520"
     },
     {
-      "id": 20950845,
-      "make": "JAGUAR",
-      "model": "F-TYPE",
-      "versionFullName": "F-Type Coupé R 5.0 V8 S/C AWD",
-      "firstRegistrationYear": 2015,
-      "mileage": 119900,
-      "price": 39900.0,
-      "horsePower": 551,
-      "transmissionType": "automatic",
-      "conditionType": "used",
-      "createdDate": "2026-10-30T14:35:27.096Z",
-      "seller": {
-        "id": 60726,
-        "name": "B.I. Concierge Basel AG",
-        "city": "Basel",
-        "zipCode": "4058"
-      },
-      "imageKey": "listing/845/20950845/451278219.jpg",
-      "imageKeys": [
-        "listing/845/20950845/451278219.jpg",
-        "listing/845/20950845/100327775.jpg",
-        "listing/845/20950845/1487821322.jpg",
-        "listing/845/20950845/280820326.jpg",
-        "listing/845/20950845/1088915916.jpg",
-        "listing/845/20950845/336788526.jpg",
-        "listing/845/20950845/1889391196.jpg",
-        "listing/845/20950845/1983340897.jpg",
-        "listing/845/20950845/696286190.jpg",
-        "listing/845/20950845/1027753604.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20950845"
-    },
-    {
       "id": 20221212,
       "make": "MERCEDES-BENZ",
       "model": "S 350",
@@ -258,6 +225,39 @@
         "listing/212/20221212/1868600509.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/20221212"
+    },
+    {
+      "id": 20950845,
+      "make": "JAGUAR",
+      "model": "F-TYPE",
+      "versionFullName": "F-Type Coupé R 5.0 V8 S/C AWD",
+      "firstRegistrationYear": 2015,
+      "mileage": 119900,
+      "price": 39900.0,
+      "horsePower": 551,
+      "transmissionType": "automatic",
+      "conditionType": "used",
+      "createdDate": "2026-10-30T14:35:27.096Z",
+      "seller": {
+        "id": 60726,
+        "name": "B.I. Concierge Basel AG",
+        "city": "Basel",
+        "zipCode": "4058"
+      },
+      "imageKey": "listing/845/20950845/451278219.jpg",
+      "imageKeys": [
+        "listing/845/20950845/451278219.jpg",
+        "listing/845/20950845/100327775.jpg",
+        "listing/845/20950845/1487821322.jpg",
+        "listing/845/20950845/280820326.jpg",
+        "listing/845/20950845/1088915916.jpg",
+        "listing/845/20950845/336788526.jpg",
+        "listing/845/20950845/1889391196.jpg",
+        "listing/845/20950845/1983340897.jpg",
+        "listing/845/20950845/696286190.jpg",
+        "listing/845/20950845/1027753604.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/20950845"
     },
     {
       "id": 20972337,
@@ -729,42 +729,43 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/20962250"
     },
     {
-      "id": 12715365,
+      "id": 12661047,
       "make": "MASERATI",
       "model": "GRECALE",
-      "versionFullName": "GRECALE 2.0 MHEV MODENA MY25 330PS",
+      "versionFullName": "GRECALE 2.0 MHEV MODENA 330PS",
       "firstRegistrationYear": 2024,
-      "mileage": 33000,
+      "mileage": 35000,
       "price": 66000.0,
       "horsePower": 330,
       "transmissionType": "automatic",
       "conditionType": "used",
-      "createdDate": "2025-08-29T08:40:53.628Z",
+      "createdDate": "2025-08-07T09:17:58.161Z",
       "seller": {
         "id": 105,
         "name": "B.I. Collection BS AG",
         "city": "Reinach BL",
         "zipCode": "4153"
       },
-      "imageKey": "listing/365/12715365/1387840166.jpg",
+      "imageKey": "listing/47/12661047/800645559.jpg",
       "imageKeys": [
-        "listing/365/12715365/1387840166.jpg",
-        "listing/365/12715365/488267308.jpg",
-        "listing/365/12715365/582361407.jpg",
-        "listing/365/12715365/32770939.jpg",
-        "listing/365/12715365/1083494060.jpg",
-        "listing/365/12715365/1991888284.jpg",
-        "listing/365/12715365/1296218083.jpg",
-        "listing/365/12715365/1638666922.jpg",
-        "listing/365/12715365/668488296.jpg",
-        "listing/365/12715365/1322447799.jpg",
-        "listing/365/12715365/570978465.jpg",
-        "listing/365/12715365/723630535.jpg",
-        "listing/365/12715365/293980206.jpg",
-        "listing/365/12715365/1015383482.jpg",
-        "listing/365/12715365/332335704.jpg"
+        "listing/47/12661047/800645559.jpg",
+        "listing/47/12661047/1243804879.jpg",
+        "listing/47/12661047/1909782638.jpg",
+        "listing/47/12661047/349389267.jpg",
+        "listing/47/12661047/1928359006.jpg",
+        "listing/47/12661047/21059009.jpg",
+        "listing/47/12661047/1069140796.jpg",
+        "listing/47/12661047/2092435711.jpg",
+        "listing/47/12661047/1387360039.jpg",
+        "listing/47/12661047/781433112.jpg",
+        "listing/47/12661047/722646548.jpg",
+        "listing/47/12661047/1441105114.jpg",
+        "listing/47/12661047/1288090976.jpg",
+        "listing/47/12661047/1850496184.jpg",
+        "listing/47/12661047/1692766782.jpg",
+        "listing/47/12661047/1323893043.jpg"
       ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/12715365"
+      "listingUrl": "https://www.autoscout24.ch/de/d/12661047"
     },
     {
       "id": 12715365,
@@ -3682,6 +3683,45 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/12541930"
     },
     {
+      "id": 20411878,
+      "make": "FERRARI",
+      "model": "296",
+      "versionFullName": "296 GTB",
+      "firstRegistrationYear": 2023,
+      "mileage": 12300,
+      "price": 239000.0,
+      "horsePower": 830,
+      "transmissionType": "semi-automatic",
+      "conditionType": "used",
+      "createdDate": "2026-04-27T13:55:04.088Z",
+      "seller": {
+        "id": 60699,
+        "name": "B.I. Collection - Ferrari Zürich",
+        "city": "Urdorf-Zürich",
+        "zipCode": "8902"
+      },
+      "imageKey": "listing/878/20411878/876957682.jpg",
+      "imageKeys": [
+        "listing/878/20411878/876957682.jpg",
+        "listing/878/20411878/766454015.jpg",
+        "listing/878/20411878/261859346.jpg",
+        "listing/878/20411878/440907292.jpg",
+        "listing/878/20411878/251459983.jpg",
+        "listing/878/20411878/1446676105.jpg",
+        "listing/878/20411878/887367327.jpg",
+        "listing/878/20411878/1583736929.jpg",
+        "listing/878/20411878/1328044411.jpg",
+        "listing/878/20411878/2041588763.jpg",
+        "listing/878/20411878/565863754.jpg",
+        "listing/878/20411878/377850289.jpg",
+        "listing/878/20411878/1960593276.jpg",
+        "listing/878/20411878/1689904003.jpg",
+        "listing/878/20411878/1120995879.jpg",
+        "listing/878/20411878/1895239998.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/20411878"
+    },
+    {
       "id": 20499931,
       "make": "MERCEDES-BENZ",
       "model": "G 63 AMG",
@@ -3767,45 +3807,6 @@
         "listing/602/20826602/491365089.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/20826602"
-    },
-    {
-      "id": 20411878,
-      "make": "FERRARI",
-      "model": "296",
-      "versionFullName": "296 GTB",
-      "firstRegistrationYear": 2023,
-      "mileage": 12300,
-      "price": 258000.0,
-      "horsePower": 830,
-      "transmissionType": "semi-automatic",
-      "conditionType": "used",
-      "createdDate": "2026-04-27T13:55:04.088Z",
-      "seller": {
-        "id": 60699,
-        "name": "B.I. Collection - Ferrari Zürich",
-        "city": "Urdorf-Zürich",
-        "zipCode": "8902"
-      },
-      "imageKey": "listing/878/20411878/876957682.jpg",
-      "imageKeys": [
-        "listing/878/20411878/876957682.jpg",
-        "listing/878/20411878/766454015.jpg",
-        "listing/878/20411878/261859346.jpg",
-        "listing/878/20411878/440907292.jpg",
-        "listing/878/20411878/251459983.jpg",
-        "listing/878/20411878/1446676105.jpg",
-        "listing/878/20411878/887367327.jpg",
-        "listing/878/20411878/1583736929.jpg",
-        "listing/878/20411878/1328044411.jpg",
-        "listing/878/20411878/2041588763.jpg",
-        "listing/878/20411878/565863754.jpg",
-        "listing/878/20411878/377850289.jpg",
-        "listing/878/20411878/1960593276.jpg",
-        "listing/878/20411878/1689904003.jpg",
-        "listing/878/20411878/1120995879.jpg",
-        "listing/878/20411878/1895239998.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20411878"
     },
     {
       "id": 20179545,
