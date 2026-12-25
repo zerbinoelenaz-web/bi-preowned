@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T10:15:10.587612+00:00",
+  "timestamp": "2026-12-25T17:36:19.315268+00:00",
   "count": 124,
   "listings": [
     {
@@ -190,39 +190,6 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/11168520"
     },
     {
-      "id": 20950845,
-      "make": "JAGUAR",
-      "model": "F-TYPE",
-      "versionFullName": "F-Type Coupé R 5.0 V8 S/C AWD",
-      "firstRegistrationYear": 2015,
-      "mileage": 119900,
-      "price": 39900.0,
-      "horsePower": 551,
-      "transmissionType": "automatic",
-      "conditionType": "used",
-      "createdDate": "2026-10-30T14:35:27.096Z",
-      "seller": {
-        "id": 60726,
-        "name": "B.I. Concierge Basel AG",
-        "city": "Basel",
-        "zipCode": "4058"
-      },
-      "imageKey": "listing/845/20950845/451278219.jpg",
-      "imageKeys": [
-        "listing/845/20950845/451278219.jpg",
-        "listing/845/20950845/100327775.jpg",
-        "listing/845/20950845/1487821322.jpg",
-        "listing/845/20950845/280820326.jpg",
-        "listing/845/20950845/1088915916.jpg",
-        "listing/845/20950845/336788526.jpg",
-        "listing/845/20950845/1889391196.jpg",
-        "listing/845/20950845/1983340897.jpg",
-        "listing/845/20950845/696286190.jpg",
-        "listing/845/20950845/1027753604.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20950845"
-    },
-    {
       "id": 20221212,
       "make": "MERCEDES-BENZ",
       "model": "S 350",
@@ -258,6 +225,39 @@
         "listing/212/20221212/1868600509.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/20221212"
+    },
+    {
+      "id": 20950845,
+      "make": "JAGUAR",
+      "model": "F-TYPE",
+      "versionFullName": "F-Type Coupé R 5.0 V8 S/C AWD",
+      "firstRegistrationYear": 2015,
+      "mileage": 119900,
+      "price": 39900.0,
+      "horsePower": 551,
+      "transmissionType": "automatic",
+      "conditionType": "used",
+      "createdDate": "2026-10-30T14:35:27.096Z",
+      "seller": {
+        "id": 60726,
+        "name": "B.I. Concierge Basel AG",
+        "city": "Basel",
+        "zipCode": "4058"
+      },
+      "imageKey": "listing/845/20950845/451278219.jpg",
+      "imageKeys": [
+        "listing/845/20950845/451278219.jpg",
+        "listing/845/20950845/100327775.jpg",
+        "listing/845/20950845/1487821322.jpg",
+        "listing/845/20950845/280820326.jpg",
+        "listing/845/20950845/1088915916.jpg",
+        "listing/845/20950845/336788526.jpg",
+        "listing/845/20950845/1889391196.jpg",
+        "listing/845/20950845/1983340897.jpg",
+        "listing/845/20950845/696286190.jpg",
+        "listing/845/20950845/1027753604.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/20950845"
     },
     {
       "id": 20972337,
@@ -338,48 +338,6 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/20694757"
     },
     {
-      "id": 20529437,
-      "make": "PUCH",
-      "model": "G",
-      "versionFullName": "G 500 V8",
-      "firstRegistrationYear": 1999,
-      "mileage": 282000,
-      "price": 49900.0,
-      "horsePower": 296,
-      "transmissionType": "automatic",
-      "conditionType": "used",
-      "createdDate": "2026-06-06T09:55:19.558Z",
-      "seller": {
-        "id": 60812,
-        "name": "B.I. Collection BE AG",
-        "city": "Feutersoey",
-        "zipCode": "3784"
-      },
-      "imageKey": "listing/437/20529437/1209126415.jpg",
-      "imageKeys": [
-        "listing/437/20529437/1209126415.jpg",
-        "listing/437/20529437/2054814707.jpg",
-        "listing/437/20529437/1866342247.jpg",
-        "listing/437/20529437/832426088.jpg",
-        "listing/437/20529437/1870080609.jpg",
-        "listing/437/20529437/1710226897.jpg",
-        "listing/437/20529437/482541562.jpg",
-        "listing/437/20529437/1846543562.jpg",
-        "listing/437/20529437/1208585946.jpg",
-        "listing/437/20529437/1223811175.jpg",
-        "listing/437/20529437/593063655.jpg",
-        "listing/437/20529437/1722391717.jpg",
-        "listing/437/20529437/952169279.jpg",
-        "listing/437/20529437/1045706789.jpg",
-        "listing/437/20529437/508786645.jpg",
-        "listing/437/20529437/1605101628.jpg",
-        "listing/437/20529437/621002053.jpg",
-        "listing/437/20529437/772727136.jpg",
-        "listing/437/20529437/917917397.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20529437"
-    },
-    {
       "id": 20543800,
       "make": "AUDI",
       "model": "TT",
@@ -452,6 +410,48 @@
         "listing/298/20966298/1196615142.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/20966298"
+    },
+    {
+      "id": 20529437,
+      "make": "PUCH",
+      "model": "G",
+      "versionFullName": "G 500 V8",
+      "firstRegistrationYear": 1999,
+      "mileage": 282000,
+      "price": 49900.0,
+      "horsePower": 296,
+      "transmissionType": "automatic",
+      "conditionType": "used",
+      "createdDate": "2026-06-06T09:55:19.558Z",
+      "seller": {
+        "id": 60812,
+        "name": "B.I. Collection BE AG",
+        "city": "Feutersoey",
+        "zipCode": "3784"
+      },
+      "imageKey": "listing/437/20529437/1209126415.jpg",
+      "imageKeys": [
+        "listing/437/20529437/1209126415.jpg",
+        "listing/437/20529437/2054814707.jpg",
+        "listing/437/20529437/1866342247.jpg",
+        "listing/437/20529437/832426088.jpg",
+        "listing/437/20529437/1870080609.jpg",
+        "listing/437/20529437/1710226897.jpg",
+        "listing/437/20529437/482541562.jpg",
+        "listing/437/20529437/1846543562.jpg",
+        "listing/437/20529437/1208585946.jpg",
+        "listing/437/20529437/1223811175.jpg",
+        "listing/437/20529437/593063655.jpg",
+        "listing/437/20529437/1722391717.jpg",
+        "listing/437/20529437/952169279.jpg",
+        "listing/437/20529437/1045706789.jpg",
+        "listing/437/20529437/508786645.jpg",
+        "listing/437/20529437/1605101628.jpg",
+        "listing/437/20529437/621002053.jpg",
+        "listing/437/20529437/772727136.jpg",
+        "listing/437/20529437/917917397.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/20529437"
     },
     {
       "id": 20979631,
@@ -767,43 +767,42 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/12715365"
     },
     {
-      "id": 12661047,
+      "id": 12715365,
       "make": "MASERATI",
       "model": "GRECALE",
-      "versionFullName": "GRECALE 2.0 MHEV MODENA 330PS",
+      "versionFullName": "GRECALE 2.0 MHEV MODENA MY25 330PS",
       "firstRegistrationYear": 2024,
-      "mileage": 35000,
+      "mileage": 33000,
       "price": 66000.0,
       "horsePower": 330,
       "transmissionType": "automatic",
       "conditionType": "used",
-      "createdDate": "2025-08-07T09:17:58.161Z",
+      "createdDate": "2025-08-29T08:40:53.628Z",
       "seller": {
         "id": 105,
         "name": "B.I. Collection BS AG",
         "city": "Reinach BL",
         "zipCode": "4153"
       },
-      "imageKey": "listing/47/12661047/800645559.jpg",
+      "imageKey": "listing/365/12715365/1387840166.jpg",
       "imageKeys": [
-        "listing/47/12661047/800645559.jpg",
-        "listing/47/12661047/1243804879.jpg",
-        "listing/47/12661047/1909782638.jpg",
-        "listing/47/12661047/349389267.jpg",
-        "listing/47/12661047/1928359006.jpg",
-        "listing/47/12661047/21059009.jpg",
-        "listing/47/12661047/1069140796.jpg",
-        "listing/47/12661047/2092435711.jpg",
-        "listing/47/12661047/1387360039.jpg",
-        "listing/47/12661047/781433112.jpg",
-        "listing/47/12661047/722646548.jpg",
-        "listing/47/12661047/1441105114.jpg",
-        "listing/47/12661047/1288090976.jpg",
-        "listing/47/12661047/1850496184.jpg",
-        "listing/47/12661047/1692766782.jpg",
-        "listing/47/12661047/1323893043.jpg"
+        "listing/365/12715365/1387840166.jpg",
+        "listing/365/12715365/488267308.jpg",
+        "listing/365/12715365/582361407.jpg",
+        "listing/365/12715365/32770939.jpg",
+        "listing/365/12715365/1083494060.jpg",
+        "listing/365/12715365/1991888284.jpg",
+        "listing/365/12715365/1296218083.jpg",
+        "listing/365/12715365/1638666922.jpg",
+        "listing/365/12715365/668488296.jpg",
+        "listing/365/12715365/1322447799.jpg",
+        "listing/365/12715365/570978465.jpg",
+        "listing/365/12715365/723630535.jpg",
+        "listing/365/12715365/293980206.jpg",
+        "listing/365/12715365/1015383482.jpg",
+        "listing/365/12715365/332335704.jpg"
       ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/12661047"
+      "listingUrl": "https://www.autoscout24.ch/de/d/12715365"
     },
     {
       "id": 20524652,
@@ -1188,44 +1187,6 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/20781997"
     },
     {
-      "id": 20867178,
-      "make": "PORSCHE",
-      "model": "TAYCAN",
-      "versionFullName": "Taycan Turbo",
-      "firstRegistrationYear": 2020,
-      "mileage": 58800,
-      "price": 79900.0,
-      "horsePower": 626,
-      "transmissionType": "automatic",
-      "conditionType": "used",
-      "createdDate": "2026-09-30T12:12:21.858Z",
-      "seller": {
-        "id": 60812,
-        "name": "B.I. Collection BE AG",
-        "city": "Feutersoey",
-        "zipCode": "3784"
-      },
-      "imageKey": "listing/178/20867178/230770386.jpg",
-      "imageKeys": [
-        "listing/178/20867178/230770386.jpg",
-        "listing/178/20867178/1159122147.jpg",
-        "listing/178/20867178/704608039.jpg",
-        "listing/178/20867178/222958123.jpg",
-        "listing/178/20867178/2120885224.jpg",
-        "listing/178/20867178/286116878.jpg",
-        "listing/178/20867178/2098345957.jpg",
-        "listing/178/20867178/842533908.jpg",
-        "listing/178/20867178/905176299.jpg",
-        "listing/178/20867178/1930088783.jpg",
-        "listing/178/20867178/420660570.jpg",
-        "listing/178/20867178/1502514844.jpg",
-        "listing/178/20867178/1907426531.jpg",
-        "listing/178/20867178/1248781336.jpg",
-        "listing/178/20867178/1758589995.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20867178"
-    },
-    {
       "id": 21019418,
       "make": "MERCEDES-BENZ",
       "model": "S 500",
@@ -1262,6 +1223,44 @@
         "listing/418/21019418/1962786330.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/21019418"
+    },
+    {
+      "id": 20867178,
+      "make": "PORSCHE",
+      "model": "TAYCAN",
+      "versionFullName": "Taycan Turbo",
+      "firstRegistrationYear": 2020,
+      "mileage": 58800,
+      "price": 79900.0,
+      "horsePower": 626,
+      "transmissionType": "automatic",
+      "conditionType": "used",
+      "createdDate": "2026-09-30T12:12:21.858Z",
+      "seller": {
+        "id": 60812,
+        "name": "B.I. Collection BE AG",
+        "city": "Feutersoey",
+        "zipCode": "3784"
+      },
+      "imageKey": "listing/178/20867178/230770386.jpg",
+      "imageKeys": [
+        "listing/178/20867178/230770386.jpg",
+        "listing/178/20867178/1159122147.jpg",
+        "listing/178/20867178/704608039.jpg",
+        "listing/178/20867178/222958123.jpg",
+        "listing/178/20867178/2120885224.jpg",
+        "listing/178/20867178/286116878.jpg",
+        "listing/178/20867178/2098345957.jpg",
+        "listing/178/20867178/842533908.jpg",
+        "listing/178/20867178/905176299.jpg",
+        "listing/178/20867178/1930088783.jpg",
+        "listing/178/20867178/420660570.jpg",
+        "listing/178/20867178/1502514844.jpg",
+        "listing/178/20867178/1907426531.jpg",
+        "listing/178/20867178/1248781336.jpg",
+        "listing/178/20867178/1758589995.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/20867178"
     },
     {
       "id": 12508253,
