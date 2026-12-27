@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T20:44:49.543939+00:00",
+  "timestamp": "2026-12-27T00:31:33.453628+00:00",
   "count": 124,
   "listings": [
     {
@@ -920,44 +920,6 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/20963001"
     },
     {
-      "id": 21025345,
-      "make": "MERCEDES-BENZ",
-      "model": "GLC 300",
-      "versionFullName": "GLC 300 de 4Matic 9G-Tronic",
-      "firstRegistrationYear": 2025,
-      "mileage": 21700,
-      "price": 69900.0,
-      "horsePower": 335,
-      "transmissionType": "automatic",
-      "conditionType": "used",
-      "createdDate": "2026-11-26T16:03:10.096Z",
-      "seller": {
-        "id": 60812,
-        "name": "B.I. Collection BE AG",
-        "city": "Feutersoey",
-        "zipCode": "3784"
-      },
-      "imageKey": "listing/345/21025345/500231763.jpg",
-      "imageKeys": [
-        "listing/345/21025345/500231763.jpg",
-        "listing/345/21025345/756144376.jpg",
-        "listing/345/21025345/2085937416.jpg",
-        "listing/345/21025345/856330959.jpg",
-        "listing/345/21025345/1366975180.jpg",
-        "listing/345/21025345/1427037805.jpg",
-        "listing/345/21025345/1297481468.jpg",
-        "listing/345/21025345/798276284.jpg",
-        "listing/345/21025345/1168545425.jpg",
-        "listing/345/21025345/1910523330.jpg",
-        "listing/345/21025345/1185094019.jpg",
-        "listing/345/21025345/70096357.jpg",
-        "listing/345/21025345/1562493416.jpg",
-        "listing/345/21025345/1121335967.jpg",
-        "listing/345/21025345/360971403.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/21025345"
-    },
-    {
       "id": 20787071,
       "make": "MERCEDES-BENZ",
       "model": "CLA 220",
@@ -995,6 +957,44 @@
         "listing/71/20787071/1113570180.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/20787071"
+    },
+    {
+      "id": 21025345,
+      "make": "MERCEDES-BENZ",
+      "model": "GLC 300",
+      "versionFullName": "GLC 300 de 4Matic 9G-Tronic",
+      "firstRegistrationYear": 2025,
+      "mileage": 21700,
+      "price": 69900.0,
+      "horsePower": 335,
+      "transmissionType": "automatic",
+      "conditionType": "used",
+      "createdDate": "2026-11-26T16:03:10.096Z",
+      "seller": {
+        "id": 60812,
+        "name": "B.I. Collection BE AG",
+        "city": "Feutersoey",
+        "zipCode": "3784"
+      },
+      "imageKey": "listing/345/21025345/500231763.jpg",
+      "imageKeys": [
+        "listing/345/21025345/500231763.jpg",
+        "listing/345/21025345/756144376.jpg",
+        "listing/345/21025345/2085937416.jpg",
+        "listing/345/21025345/856330959.jpg",
+        "listing/345/21025345/1366975180.jpg",
+        "listing/345/21025345/1427037805.jpg",
+        "listing/345/21025345/1297481468.jpg",
+        "listing/345/21025345/798276284.jpg",
+        "listing/345/21025345/1168545425.jpg",
+        "listing/345/21025345/1910523330.jpg",
+        "listing/345/21025345/1185094019.jpg",
+        "listing/345/21025345/70096357.jpg",
+        "listing/345/21025345/1562493416.jpg",
+        "listing/345/21025345/1121335967.jpg",
+        "listing/345/21025345/360971403.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/21025345"
     },
     {
       "id": 21088592,
@@ -3424,45 +3424,6 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/21001752"
     },
     {
-      "id": 20207894,
-      "make": "PORSCHE",
-      "model": "911",
-      "versionFullName": "911 GT3 RS PDK",
-      "firstRegistrationYear": 2018,
-      "mileage": 29050,
-      "price": 199911.0,
-      "horsePower": 521,
-      "transmissionType": "semi-automatic",
-      "conditionType": "used",
-      "createdDate": "2026-02-13T09:08:05.145Z",
-      "seller": {
-        "id": 60812,
-        "name": "B.I. Collection BE AG",
-        "city": "Feutersoey",
-        "zipCode": "3784"
-      },
-      "imageKey": "listing/894/20207894/635260081.jpg",
-      "imageKeys": [
-        "listing/894/20207894/635260081.jpg",
-        "listing/894/20207894/927917998.jpg",
-        "listing/894/20207894/1091101136.jpg",
-        "listing/894/20207894/2128353171.jpg",
-        "listing/894/20207894/1198829104.jpg",
-        "listing/894/20207894/1722807004.jpg",
-        "listing/894/20207894/2084082242.jpg",
-        "listing/894/20207894/1119645218.jpg",
-        "listing/894/20207894/999403684.jpg",
-        "listing/894/20207894/379317673.jpg",
-        "listing/894/20207894/174271067.jpg",
-        "listing/894/20207894/869826284.jpg",
-        "listing/894/20207894/2113683778.jpg",
-        "listing/894/20207894/821517108.jpg",
-        "listing/894/20207894/781800326.jpg",
-        "listing/894/20207894/1107805475.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20207894"
-    },
-    {
       "id": 20967219,
       "make": "PORSCHE",
       "model": "911",
@@ -3511,6 +3472,45 @@
         "listing/219/20967219/1789827502.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/20967219"
+    },
+    {
+      "id": 20207894,
+      "make": "PORSCHE",
+      "model": "911",
+      "versionFullName": "911 GT3 RS PDK",
+      "firstRegistrationYear": 2018,
+      "mileage": 29050,
+      "price": 199911.0,
+      "horsePower": 521,
+      "transmissionType": "semi-automatic",
+      "conditionType": "used",
+      "createdDate": "2026-02-13T09:08:05.145Z",
+      "seller": {
+        "id": 60812,
+        "name": "B.I. Collection BE AG",
+        "city": "Feutersoey",
+        "zipCode": "3784"
+      },
+      "imageKey": "listing/894/20207894/635260081.jpg",
+      "imageKeys": [
+        "listing/894/20207894/635260081.jpg",
+        "listing/894/20207894/927917998.jpg",
+        "listing/894/20207894/1091101136.jpg",
+        "listing/894/20207894/2128353171.jpg",
+        "listing/894/20207894/1198829104.jpg",
+        "listing/894/20207894/1722807004.jpg",
+        "listing/894/20207894/2084082242.jpg",
+        "listing/894/20207894/1119645218.jpg",
+        "listing/894/20207894/999403684.jpg",
+        "listing/894/20207894/379317673.jpg",
+        "listing/894/20207894/174271067.jpg",
+        "listing/894/20207894/869826284.jpg",
+        "listing/894/20207894/2113683778.jpg",
+        "listing/894/20207894/821517108.jpg",
+        "listing/894/20207894/781800326.jpg",
+        "listing/894/20207894/1107805475.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/20207894"
     },
     {
       "id": 20785796,
