@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T06:59:28.965165+00:00",
+  "timestamp": "2026-12-27T14:26:43.426495+00:00",
   "count": 124,
   "listings": [
     {
@@ -338,6 +338,48 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/20694757"
     },
     {
+      "id": 20529437,
+      "make": "PUCH",
+      "model": "G",
+      "versionFullName": "G 500 V8",
+      "firstRegistrationYear": 1999,
+      "mileage": 282000,
+      "price": 49900.0,
+      "horsePower": 296,
+      "transmissionType": "automatic",
+      "conditionType": "used",
+      "createdDate": "2026-06-06T09:55:19.558Z",
+      "seller": {
+        "id": 60812,
+        "name": "B.I. Collection BE AG",
+        "city": "Feutersoey",
+        "zipCode": "3784"
+      },
+      "imageKey": "listing/437/20529437/1209126415.jpg",
+      "imageKeys": [
+        "listing/437/20529437/1209126415.jpg",
+        "listing/437/20529437/2054814707.jpg",
+        "listing/437/20529437/1866342247.jpg",
+        "listing/437/20529437/832426088.jpg",
+        "listing/437/20529437/1870080609.jpg",
+        "listing/437/20529437/1710226897.jpg",
+        "listing/437/20529437/482541562.jpg",
+        "listing/437/20529437/1846543562.jpg",
+        "listing/437/20529437/1208585946.jpg",
+        "listing/437/20529437/1223811175.jpg",
+        "listing/437/20529437/593063655.jpg",
+        "listing/437/20529437/1722391717.jpg",
+        "listing/437/20529437/952169279.jpg",
+        "listing/437/20529437/1045706789.jpg",
+        "listing/437/20529437/508786645.jpg",
+        "listing/437/20529437/1605101628.jpg",
+        "listing/437/20529437/621002053.jpg",
+        "listing/437/20529437/772727136.jpg",
+        "listing/437/20529437/917917397.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/20529437"
+    },
+    {
       "id": 20543800,
       "make": "AUDI",
       "model": "TT",
@@ -410,48 +452,6 @@
         "listing/298/20966298/1196615142.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/20966298"
-    },
-    {
-      "id": 20529437,
-      "make": "PUCH",
-      "model": "G",
-      "versionFullName": "G 500 V8",
-      "firstRegistrationYear": 1999,
-      "mileage": 282000,
-      "price": 49900.0,
-      "horsePower": 296,
-      "transmissionType": "automatic",
-      "conditionType": "used",
-      "createdDate": "2026-06-06T09:55:19.558Z",
-      "seller": {
-        "id": 60812,
-        "name": "B.I. Collection BE AG",
-        "city": "Feutersoey",
-        "zipCode": "3784"
-      },
-      "imageKey": "listing/437/20529437/1209126415.jpg",
-      "imageKeys": [
-        "listing/437/20529437/1209126415.jpg",
-        "listing/437/20529437/2054814707.jpg",
-        "listing/437/20529437/1866342247.jpg",
-        "listing/437/20529437/832426088.jpg",
-        "listing/437/20529437/1870080609.jpg",
-        "listing/437/20529437/1710226897.jpg",
-        "listing/437/20529437/482541562.jpg",
-        "listing/437/20529437/1846543562.jpg",
-        "listing/437/20529437/1208585946.jpg",
-        "listing/437/20529437/1223811175.jpg",
-        "listing/437/20529437/593063655.jpg",
-        "listing/437/20529437/1722391717.jpg",
-        "listing/437/20529437/952169279.jpg",
-        "listing/437/20529437/1045706789.jpg",
-        "listing/437/20529437/508786645.jpg",
-        "listing/437/20529437/1605101628.jpg",
-        "listing/437/20529437/621002053.jpg",
-        "listing/437/20529437/772727136.jpg",
-        "listing/437/20529437/917917397.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20529437"
     },
     {
       "id": 20979631,
@@ -729,6 +729,44 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/20962250"
     },
     {
+      "id": 12715365,
+      "make": "MASERATI",
+      "model": "GRECALE",
+      "versionFullName": "GRECALE 2.0 MHEV MODENA MY25 330PS",
+      "firstRegistrationYear": 2024,
+      "mileage": 33000,
+      "price": 66000.0,
+      "horsePower": 330,
+      "transmissionType": "automatic",
+      "conditionType": "used",
+      "createdDate": "2025-08-29T08:40:53.628Z",
+      "seller": {
+        "id": 105,
+        "name": "B.I. Collection BS AG",
+        "city": "Reinach BL",
+        "zipCode": "4153"
+      },
+      "imageKey": "listing/365/12715365/1387840166.jpg",
+      "imageKeys": [
+        "listing/365/12715365/1387840166.jpg",
+        "listing/365/12715365/488267308.jpg",
+        "listing/365/12715365/582361407.jpg",
+        "listing/365/12715365/32770939.jpg",
+        "listing/365/12715365/1083494060.jpg",
+        "listing/365/12715365/1991888284.jpg",
+        "listing/365/12715365/1296218083.jpg",
+        "listing/365/12715365/1638666922.jpg",
+        "listing/365/12715365/668488296.jpg",
+        "listing/365/12715365/1322447799.jpg",
+        "listing/365/12715365/570978465.jpg",
+        "listing/365/12715365/723630535.jpg",
+        "listing/365/12715365/293980206.jpg",
+        "listing/365/12715365/1015383482.jpg",
+        "listing/365/12715365/332335704.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/12715365"
+    },
+    {
       "id": 12661047,
       "make": "MASERATI",
       "model": "GRECALE",
@@ -766,44 +804,6 @@
         "listing/47/12661047/1323893043.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/12661047"
-    },
-    {
-      "id": 12715365,
-      "make": "MASERATI",
-      "model": "GRECALE",
-      "versionFullName": "GRECALE 2.0 MHEV MODENA MY25 330PS",
-      "firstRegistrationYear": 2024,
-      "mileage": 33000,
-      "price": 66000.0,
-      "horsePower": 330,
-      "transmissionType": "automatic",
-      "conditionType": "used",
-      "createdDate": "2025-08-29T08:40:53.628Z",
-      "seller": {
-        "id": 105,
-        "name": "B.I. Collection BS AG",
-        "city": "Reinach BL",
-        "zipCode": "4153"
-      },
-      "imageKey": "listing/365/12715365/1387840166.jpg",
-      "imageKeys": [
-        "listing/365/12715365/1387840166.jpg",
-        "listing/365/12715365/488267308.jpg",
-        "listing/365/12715365/582361407.jpg",
-        "listing/365/12715365/32770939.jpg",
-        "listing/365/12715365/1083494060.jpg",
-        "listing/365/12715365/1991888284.jpg",
-        "listing/365/12715365/1296218083.jpg",
-        "listing/365/12715365/1638666922.jpg",
-        "listing/365/12715365/668488296.jpg",
-        "listing/365/12715365/1322447799.jpg",
-        "listing/365/12715365/570978465.jpg",
-        "listing/365/12715365/723630535.jpg",
-        "listing/365/12715365/293980206.jpg",
-        "listing/365/12715365/1015383482.jpg",
-        "listing/365/12715365/332335704.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/12715365"
     },
     {
       "id": 20524652,
