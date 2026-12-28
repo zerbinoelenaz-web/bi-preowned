@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T05:54:54.505599+00:00",
+  "timestamp": "2026-12-28T16:12:38.871518+00:00",
   "count": 124,
   "listings": [
     {
@@ -155,6 +155,39 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/20090535"
     },
     {
+      "id": 20950845,
+      "make": "JAGUAR",
+      "model": "F-TYPE",
+      "versionFullName": "F-Type Coupé R 5.0 V8 S/C AWD",
+      "firstRegistrationYear": 2015,
+      "mileage": 119900,
+      "price": 39900.0,
+      "horsePower": 551,
+      "transmissionType": "automatic",
+      "conditionType": "used",
+      "createdDate": "2026-10-30T14:35:27.096Z",
+      "seller": {
+        "id": 60726,
+        "name": "B.I. Concierge Basel AG",
+        "city": "Basel",
+        "zipCode": "4058"
+      },
+      "imageKey": "listing/845/20950845/451278219.jpg",
+      "imageKeys": [
+        "listing/845/20950845/451278219.jpg",
+        "listing/845/20950845/100327775.jpg",
+        "listing/845/20950845/1487821322.jpg",
+        "listing/845/20950845/280820326.jpg",
+        "listing/845/20950845/1088915916.jpg",
+        "listing/845/20950845/336788526.jpg",
+        "listing/845/20950845/1889391196.jpg",
+        "listing/845/20950845/1983340897.jpg",
+        "listing/845/20950845/696286190.jpg",
+        "listing/845/20950845/1027753604.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/20950845"
+    },
+    {
       "id": 11168520,
       "make": "MERCEDES-BENZ",
       "model": "C 200",
@@ -188,39 +221,6 @@
         "listing/520/11168520/958807069.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/11168520"
-    },
-    {
-      "id": 20950845,
-      "make": "JAGUAR",
-      "model": "F-TYPE",
-      "versionFullName": "F-Type Coupé R 5.0 V8 S/C AWD",
-      "firstRegistrationYear": 2015,
-      "mileage": 119900,
-      "price": 39900.0,
-      "horsePower": 551,
-      "transmissionType": "automatic",
-      "conditionType": "used",
-      "createdDate": "2026-10-30T14:35:27.096Z",
-      "seller": {
-        "id": 60726,
-        "name": "B.I. Concierge Basel AG",
-        "city": "Basel",
-        "zipCode": "4058"
-      },
-      "imageKey": "listing/845/20950845/451278219.jpg",
-      "imageKeys": [
-        "listing/845/20950845/451278219.jpg",
-        "listing/845/20950845/100327775.jpg",
-        "listing/845/20950845/1487821322.jpg",
-        "listing/845/20950845/280820326.jpg",
-        "listing/845/20950845/1088915916.jpg",
-        "listing/845/20950845/336788526.jpg",
-        "listing/845/20950845/1889391196.jpg",
-        "listing/845/20950845/1983340897.jpg",
-        "listing/845/20950845/696286190.jpg",
-        "listing/845/20950845/1027753604.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20950845"
     },
     {
       "id": 20221212,
@@ -260,45 +260,6 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/20221212"
     },
     {
-      "id": 20972337,
-      "make": "MASERATI",
-      "model": "LEVANTE",
-      "versionFullName": "LEVANTE 2.0 MHEV GT Hybrid 330PS",
-      "firstRegistrationYear": 2022,
-      "mileage": 39000,
-      "price": 49000.0,
-      "horsePower": 331,
-      "transmissionType": "automatic",
-      "conditionType": "used",
-      "createdDate": "2026-11-07T10:33:22.328Z",
-      "seller": {
-        "id": 105,
-        "name": "B.I. Collection BS AG",
-        "city": "Reinach BL",
-        "zipCode": "4153"
-      },
-      "imageKey": "listing/337/20972337/59047241.jpg",
-      "imageKeys": [
-        "listing/337/20972337/59047241.jpg",
-        "listing/337/20972337/984340947.jpg",
-        "listing/337/20972337/1344598814.jpg",
-        "listing/337/20972337/654398406.jpg",
-        "listing/337/20972337/260918017.jpg",
-        "listing/337/20972337/970408217.jpg",
-        "listing/337/20972337/1538545095.jpg",
-        "listing/337/20972337/1874405451.jpg",
-        "listing/337/20972337/812179058.jpg",
-        "listing/337/20972337/1254105777.jpg",
-        "listing/337/20972337/1467136285.jpg",
-        "listing/337/20972337/1569556417.jpg",
-        "listing/337/20972337/2058548788.jpg",
-        "listing/337/20972337/1805178324.jpg",
-        "listing/337/20972337/1629199565.jpg",
-        "listing/337/20972337/2073265597.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20972337"
-    },
-    {
       "id": 20694757,
       "make": "MASERATI",
       "model": "GRECALE",
@@ -336,6 +297,45 @@
         "listing/757/20694757/1080838537.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/20694757"
+    },
+    {
+      "id": 20972337,
+      "make": "MASERATI",
+      "model": "LEVANTE",
+      "versionFullName": "LEVANTE 2.0 MHEV GT Hybrid 330PS",
+      "firstRegistrationYear": 2022,
+      "mileage": 39000,
+      "price": 49000.0,
+      "horsePower": 331,
+      "transmissionType": "automatic",
+      "conditionType": "used",
+      "createdDate": "2026-11-07T10:33:22.328Z",
+      "seller": {
+        "id": 105,
+        "name": "B.I. Collection BS AG",
+        "city": "Reinach BL",
+        "zipCode": "4153"
+      },
+      "imageKey": "listing/337/20972337/59047241.jpg",
+      "imageKeys": [
+        "listing/337/20972337/59047241.jpg",
+        "listing/337/20972337/984340947.jpg",
+        "listing/337/20972337/1344598814.jpg",
+        "listing/337/20972337/654398406.jpg",
+        "listing/337/20972337/260918017.jpg",
+        "listing/337/20972337/970408217.jpg",
+        "listing/337/20972337/1538545095.jpg",
+        "listing/337/20972337/1874405451.jpg",
+        "listing/337/20972337/812179058.jpg",
+        "listing/337/20972337/1254105777.jpg",
+        "listing/337/20972337/1467136285.jpg",
+        "listing/337/20972337/1569556417.jpg",
+        "listing/337/20972337/2058548788.jpg",
+        "listing/337/20972337/1805178324.jpg",
+        "listing/337/20972337/1629199565.jpg",
+        "listing/337/20972337/2073265597.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/20972337"
     },
     {
       "id": 20529437,
@@ -380,41 +380,6 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/20529437"
     },
     {
-      "id": 20543800,
-      "make": "AUDI",
-      "model": "TT",
-      "versionFullName": "TT RS ROADSTER 2.5 TFSI QUATTRO S",
-      "firstRegistrationYear": 2018,
-      "mileage": 21500,
-      "price": 49900.0,
-      "horsePower": 400,
-      "transmissionType": "semi-automatic",
-      "conditionType": "used",
-      "createdDate": "2026-06-11T11:05:02.677Z",
-      "seller": {
-        "id": 60726,
-        "name": "B.I. Concierge Basel AG",
-        "city": "Basel",
-        "zipCode": "4058"
-      },
-      "imageKey": "listing/800/20543800/1890433822.jpg",
-      "imageKeys": [
-        "listing/800/20543800/1890433822.jpg",
-        "listing/800/20543800/1292949601.jpg",
-        "listing/800/20543800/401408987.jpg",
-        "listing/800/20543800/304176808.jpg",
-        "listing/800/20543800/1498767966.jpg",
-        "listing/800/20543800/1507852035.jpg",
-        "listing/800/20543800/544514514.jpg",
-        "listing/800/20543800/326108467.jpg",
-        "listing/800/20543800/279472133.jpg",
-        "listing/800/20543800/283379943.jpg",
-        "listing/800/20543800/1196798027.jpg",
-        "listing/800/20543800/616545867.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20543800"
-    },
-    {
       "id": 20966298,
       "make": "MERCEDES-BENZ",
       "model": "GLE 350",
@@ -452,6 +417,41 @@
         "listing/298/20966298/1196615142.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/20966298"
+    },
+    {
+      "id": 20543800,
+      "make": "AUDI",
+      "model": "TT",
+      "versionFullName": "TT RS ROADSTER 2.5 TFSI QUATTRO S",
+      "firstRegistrationYear": 2018,
+      "mileage": 21500,
+      "price": 49900.0,
+      "horsePower": 400,
+      "transmissionType": "semi-automatic",
+      "conditionType": "used",
+      "createdDate": "2026-06-11T11:05:02.677Z",
+      "seller": {
+        "id": 60726,
+        "name": "B.I. Concierge Basel AG",
+        "city": "Basel",
+        "zipCode": "4058"
+      },
+      "imageKey": "listing/800/20543800/1890433822.jpg",
+      "imageKeys": [
+        "listing/800/20543800/1890433822.jpg",
+        "listing/800/20543800/1292949601.jpg",
+        "listing/800/20543800/401408987.jpg",
+        "listing/800/20543800/304176808.jpg",
+        "listing/800/20543800/1498767966.jpg",
+        "listing/800/20543800/1507852035.jpg",
+        "listing/800/20543800/544514514.jpg",
+        "listing/800/20543800/326108467.jpg",
+        "listing/800/20543800/279472133.jpg",
+        "listing/800/20543800/283379943.jpg",
+        "listing/800/20543800/1196798027.jpg",
+        "listing/800/20543800/616545867.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/20543800"
     },
     {
       "id": 20979631,
@@ -729,44 +729,6 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/20962250"
     },
     {
-      "id": 12715365,
-      "make": "MASERATI",
-      "model": "GRECALE",
-      "versionFullName": "GRECALE 2.0 MHEV MODENA MY25 330PS",
-      "firstRegistrationYear": 2024,
-      "mileage": 33000,
-      "price": 66000.0,
-      "horsePower": 330,
-      "transmissionType": "automatic",
-      "conditionType": "used",
-      "createdDate": "2025-08-29T08:40:53.628Z",
-      "seller": {
-        "id": 105,
-        "name": "B.I. Collection BS AG",
-        "city": "Reinach BL",
-        "zipCode": "4153"
-      },
-      "imageKey": "listing/365/12715365/1387840166.jpg",
-      "imageKeys": [
-        "listing/365/12715365/1387840166.jpg",
-        "listing/365/12715365/488267308.jpg",
-        "listing/365/12715365/582361407.jpg",
-        "listing/365/12715365/32770939.jpg",
-        "listing/365/12715365/1083494060.jpg",
-        "listing/365/12715365/1991888284.jpg",
-        "listing/365/12715365/1296218083.jpg",
-        "listing/365/12715365/1638666922.jpg",
-        "listing/365/12715365/668488296.jpg",
-        "listing/365/12715365/1322447799.jpg",
-        "listing/365/12715365/570978465.jpg",
-        "listing/365/12715365/723630535.jpg",
-        "listing/365/12715365/293980206.jpg",
-        "listing/365/12715365/1015383482.jpg",
-        "listing/365/12715365/332335704.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/12715365"
-    },
-    {
       "id": 12661047,
       "make": "MASERATI",
       "model": "GRECALE",
@@ -804,6 +766,44 @@
         "listing/47/12661047/1323893043.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/12661047"
+    },
+    {
+      "id": 12715365,
+      "make": "MASERATI",
+      "model": "GRECALE",
+      "versionFullName": "GRECALE 2.0 MHEV MODENA MY25 330PS",
+      "firstRegistrationYear": 2024,
+      "mileage": 33000,
+      "price": 66000.0,
+      "horsePower": 330,
+      "transmissionType": "automatic",
+      "conditionType": "used",
+      "createdDate": "2025-08-29T08:40:53.628Z",
+      "seller": {
+        "id": 105,
+        "name": "B.I. Collection BS AG",
+        "city": "Reinach BL",
+        "zipCode": "4153"
+      },
+      "imageKey": "listing/365/12715365/1387840166.jpg",
+      "imageKeys": [
+        "listing/365/12715365/1387840166.jpg",
+        "listing/365/12715365/488267308.jpg",
+        "listing/365/12715365/582361407.jpg",
+        "listing/365/12715365/32770939.jpg",
+        "listing/365/12715365/1083494060.jpg",
+        "listing/365/12715365/1991888284.jpg",
+        "listing/365/12715365/1296218083.jpg",
+        "listing/365/12715365/1638666922.jpg",
+        "listing/365/12715365/668488296.jpg",
+        "listing/365/12715365/1322447799.jpg",
+        "listing/365/12715365/570978465.jpg",
+        "listing/365/12715365/723630535.jpg",
+        "listing/365/12715365/293980206.jpg",
+        "listing/365/12715365/1015383482.jpg",
+        "listing/365/12715365/332335704.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/12715365"
     },
     {
       "id": 20524652,
@@ -883,43 +883,6 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/21098986"
     },
     {
-      "id": 20963001,
-      "make": "MERCEDES-BENZ",
-      "model": "SL 500",
-      "versionFullName": "MERCEDES-BENZ SL 500 Final Edition Automatic",
-      "firstRegistrationYear": 2001,
-      "mileage": 59500,
-      "price": 69900.0,
-      "horsePower": 306,
-      "transmissionType": null,
-      "conditionType": "used",
-      "createdDate": "2026-11-04T11:10:09.037Z",
-      "seller": {
-        "id": 60812,
-        "name": "B.I. Collection BE AG",
-        "city": "Feutersoey",
-        "zipCode": "3784"
-      },
-      "imageKey": "listing/1/20963001/458459111.jpg",
-      "imageKeys": [
-        "listing/1/20963001/458459111.jpg",
-        "listing/1/20963001/1726965252.jpg",
-        "listing/1/20963001/1023609479.jpg",
-        "listing/1/20963001/1622573079.jpg",
-        "listing/1/20963001/1730884515.jpg",
-        "listing/1/20963001/1063856929.jpg",
-        "listing/1/20963001/658055193.jpg",
-        "listing/1/20963001/1669748451.jpg",
-        "listing/1/20963001/487300228.jpg",
-        "listing/1/20963001/1213421175.jpg",
-        "listing/1/20963001/254174637.jpg",
-        "listing/1/20963001/1235783828.jpg",
-        "listing/1/20963001/1524611891.jpg",
-        "listing/1/20963001/1641957152.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20963001"
-    },
-    {
       "id": 20787071,
       "make": "MERCEDES-BENZ",
       "model": "CLA 220",
@@ -957,6 +920,43 @@
         "listing/71/20787071/1113570180.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/20787071"
+    },
+    {
+      "id": 20963001,
+      "make": "MERCEDES-BENZ",
+      "model": "SL 500",
+      "versionFullName": "MERCEDES-BENZ SL 500 Final Edition Automatic",
+      "firstRegistrationYear": 2001,
+      "mileage": 59500,
+      "price": 69900.0,
+      "horsePower": 306,
+      "transmissionType": null,
+      "conditionType": "used",
+      "createdDate": "2026-11-04T11:10:09.037Z",
+      "seller": {
+        "id": 60812,
+        "name": "B.I. Collection BE AG",
+        "city": "Feutersoey",
+        "zipCode": "3784"
+      },
+      "imageKey": "listing/1/20963001/458459111.jpg",
+      "imageKeys": [
+        "listing/1/20963001/458459111.jpg",
+        "listing/1/20963001/1726965252.jpg",
+        "listing/1/20963001/1023609479.jpg",
+        "listing/1/20963001/1622573079.jpg",
+        "listing/1/20963001/1730884515.jpg",
+        "listing/1/20963001/1063856929.jpg",
+        "listing/1/20963001/658055193.jpg",
+        "listing/1/20963001/1669748451.jpg",
+        "listing/1/20963001/487300228.jpg",
+        "listing/1/20963001/1213421175.jpg",
+        "listing/1/20963001/254174637.jpg",
+        "listing/1/20963001/1235783828.jpg",
+        "listing/1/20963001/1524611891.jpg",
+        "listing/1/20963001/1641957152.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/20963001"
     },
     {
       "id": 21025345,
@@ -1188,44 +1188,6 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/20781997"
     },
     {
-      "id": 21019418,
-      "make": "MERCEDES-BENZ",
-      "model": "S 500",
-      "versionFullName": "S 500 Cabriolet 9G-Tronic",
-      "firstRegistrationYear": 2016,
-      "mileage": 39000,
-      "price": 79900.0,
-      "horsePower": 455,
-      "transmissionType": "automatic",
-      "conditionType": "used",
-      "createdDate": "2026-11-24T17:09:45.69Z",
-      "seller": {
-        "id": 60812,
-        "name": "B.I. Collection BE AG",
-        "city": "Feutersoey",
-        "zipCode": "3784"
-      },
-      "imageKey": "listing/418/21019418/1638805327.jpg",
-      "imageKeys": [
-        "listing/418/21019418/1638805327.jpg",
-        "listing/418/21019418/1421435879.jpg",
-        "listing/418/21019418/2099847921.jpg",
-        "listing/418/21019418/2099231646.jpg",
-        "listing/418/21019418/1520754740.jpg",
-        "listing/418/21019418/1799983474.jpg",
-        "listing/418/21019418/1771636712.jpg",
-        "listing/418/21019418/351475437.jpg",
-        "listing/418/21019418/630786430.jpg",
-        "listing/418/21019418/1409832738.jpg",
-        "listing/418/21019418/231995036.jpg",
-        "listing/418/21019418/1236033369.jpg",
-        "listing/418/21019418/1367213089.jpg",
-        "listing/418/21019418/617603150.jpg",
-        "listing/418/21019418/1962786330.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/21019418"
-    },
-    {
       "id": 20867178,
       "make": "PORSCHE",
       "model": "TAYCAN",
@@ -1262,6 +1224,44 @@
         "listing/178/20867178/1758589995.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/20867178"
+    },
+    {
+      "id": 21019418,
+      "make": "MERCEDES-BENZ",
+      "model": "S 500",
+      "versionFullName": "S 500 Cabriolet 9G-Tronic",
+      "firstRegistrationYear": 2016,
+      "mileage": 39000,
+      "price": 79900.0,
+      "horsePower": 455,
+      "transmissionType": "automatic",
+      "conditionType": "used",
+      "createdDate": "2026-11-24T17:09:45.69Z",
+      "seller": {
+        "id": 60812,
+        "name": "B.I. Collection BE AG",
+        "city": "Feutersoey",
+        "zipCode": "3784"
+      },
+      "imageKey": "listing/418/21019418/1638805327.jpg",
+      "imageKeys": [
+        "listing/418/21019418/1638805327.jpg",
+        "listing/418/21019418/1421435879.jpg",
+        "listing/418/21019418/2099847921.jpg",
+        "listing/418/21019418/2099231646.jpg",
+        "listing/418/21019418/1520754740.jpg",
+        "listing/418/21019418/1799983474.jpg",
+        "listing/418/21019418/1771636712.jpg",
+        "listing/418/21019418/351475437.jpg",
+        "listing/418/21019418/630786430.jpg",
+        "listing/418/21019418/1409832738.jpg",
+        "listing/418/21019418/231995036.jpg",
+        "listing/418/21019418/1236033369.jpg",
+        "listing/418/21019418/1367213089.jpg",
+        "listing/418/21019418/617603150.jpg",
+        "listing/418/21019418/1962786330.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/21019418"
     },
     {
       "id": 12508253,
@@ -3346,44 +3346,6 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/20207715"
     },
     {
-      "id": 20807946,
-      "make": "MASERATI",
-      "model": "GRANCABRIO",
-      "versionFullName": "GRANCABRIO MODENA MY2027 490PS",
-      "firstRegistrationYear": 2026,
-      "mileage": 100,
-      "price": 199000.0,
-      "horsePower": 490,
-      "transmissionType": "automatic",
-      "conditionType": "new",
-      "createdDate": "2026-09-09T14:23:15.998Z",
-      "seller": {
-        "id": 105,
-        "name": "B.I. Collection BS AG",
-        "city": "Reinach BL",
-        "zipCode": "4153"
-      },
-      "imageKey": "listing/946/20807946/1127727797.jpg",
-      "imageKeys": [
-        "listing/946/20807946/1127727797.jpg",
-        "listing/946/20807946/1509577169.jpg",
-        "listing/946/20807946/305933227.jpg",
-        "listing/946/20807946/1273807149.jpg",
-        "listing/946/20807946/1925524370.jpg",
-        "listing/946/20807946/1558554172.jpg",
-        "listing/946/20807946/424566280.jpg",
-        "listing/946/20807946/530684081.jpg",
-        "listing/946/20807946/1880605711.jpg",
-        "listing/946/20807946/1837099753.jpg",
-        "listing/946/20807946/1882890904.jpg",
-        "listing/946/20807946/619186731.jpg",
-        "listing/946/20807946/753315699.jpg",
-        "listing/946/20807946/1603047486.jpg",
-        "listing/946/20807946/247042797.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20807946"
-    },
-    {
       "id": 21001752,
       "make": "FERRARI",
       "model": "Roma",
@@ -3422,6 +3384,44 @@
         "listing/752/21001752/1826419417.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/21001752"
+    },
+    {
+      "id": 20807946,
+      "make": "MASERATI",
+      "model": "GRANCABRIO",
+      "versionFullName": "GRANCABRIO MODENA MY2027 490PS",
+      "firstRegistrationYear": 2026,
+      "mileage": 100,
+      "price": 199000.0,
+      "horsePower": 490,
+      "transmissionType": "automatic",
+      "conditionType": "new",
+      "createdDate": "2026-09-09T14:23:15.998Z",
+      "seller": {
+        "id": 105,
+        "name": "B.I. Collection BS AG",
+        "city": "Reinach BL",
+        "zipCode": "4153"
+      },
+      "imageKey": "listing/946/20807946/1127727797.jpg",
+      "imageKeys": [
+        "listing/946/20807946/1127727797.jpg",
+        "listing/946/20807946/1509577169.jpg",
+        "listing/946/20807946/305933227.jpg",
+        "listing/946/20807946/1273807149.jpg",
+        "listing/946/20807946/1925524370.jpg",
+        "listing/946/20807946/1558554172.jpg",
+        "listing/946/20807946/424566280.jpg",
+        "listing/946/20807946/530684081.jpg",
+        "listing/946/20807946/1880605711.jpg",
+        "listing/946/20807946/1837099753.jpg",
+        "listing/946/20807946/1882890904.jpg",
+        "listing/946/20807946/619186731.jpg",
+        "listing/946/20807946/753315699.jpg",
+        "listing/946/20807946/1603047486.jpg",
+        "listing/946/20807946/247042797.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/20807946"
     },
     {
       "id": 20207894,
@@ -3599,44 +3599,6 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/21003530"
     },
     {
-      "id": 20966643,
-      "make": "PORSCHE",
-      "model": "911",
-      "versionFullName": "911 Carrera GT3 Touring",
-      "firstRegistrationYear": 2025,
-      "mileage": 2120,
-      "price": 229911.0,
-      "horsePower": 510,
-      "transmissionType": "manual",
-      "conditionType": "used",
-      "createdDate": "2026-11-05T12:46:11.249Z",
-      "seller": {
-        "id": 60812,
-        "name": "B.I. Collection BE AG",
-        "city": "Feutersoey",
-        "zipCode": "3784"
-      },
-      "imageKey": "listing/643/20966643/1490612634.jpg",
-      "imageKeys": [
-        "listing/643/20966643/1490612634.jpg",
-        "listing/643/20966643/1570660310.jpg",
-        "listing/643/20966643/953779846.jpg",
-        "listing/643/20966643/1002961459.jpg",
-        "listing/643/20966643/699486715.jpg",
-        "listing/643/20966643/150923126.jpg",
-        "listing/643/20966643/197010266.jpg",
-        "listing/643/20966643/814166000.jpg",
-        "listing/643/20966643/863281633.jpg",
-        "listing/643/20966643/1473404145.jpg",
-        "listing/643/20966643/118714720.jpg",
-        "listing/643/20966643/1749425592.jpg",
-        "listing/643/20966643/118266570.jpg",
-        "listing/643/20966643/263102402.jpg",
-        "listing/643/20966643/1309310870.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20966643"
-    },
-    {
       "id": 12541930,
       "make": "PORSCHE",
       "model": "718/BOXSTER/CAYMAN",
@@ -3681,6 +3643,44 @@
         "listing/930/12541930/2098603693.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/12541930"
+    },
+    {
+      "id": 20966643,
+      "make": "PORSCHE",
+      "model": "911",
+      "versionFullName": "911 Carrera GT3 Touring",
+      "firstRegistrationYear": 2025,
+      "mileage": 2120,
+      "price": 229911.0,
+      "horsePower": 510,
+      "transmissionType": "manual",
+      "conditionType": "used",
+      "createdDate": "2026-11-05T12:46:11.249Z",
+      "seller": {
+        "id": 60812,
+        "name": "B.I. Collection BE AG",
+        "city": "Feutersoey",
+        "zipCode": "3784"
+      },
+      "imageKey": "listing/643/20966643/1490612634.jpg",
+      "imageKeys": [
+        "listing/643/20966643/1490612634.jpg",
+        "listing/643/20966643/1570660310.jpg",
+        "listing/643/20966643/953779846.jpg",
+        "listing/643/20966643/1002961459.jpg",
+        "listing/643/20966643/699486715.jpg",
+        "listing/643/20966643/150923126.jpg",
+        "listing/643/20966643/197010266.jpg",
+        "listing/643/20966643/814166000.jpg",
+        "listing/643/20966643/863281633.jpg",
+        "listing/643/20966643/1473404145.jpg",
+        "listing/643/20966643/118714720.jpg",
+        "listing/643/20966643/1749425592.jpg",
+        "listing/643/20966643/118266570.jpg",
+        "listing/643/20966643/263102402.jpg",
+        "listing/643/20966643/1309310870.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/20966643"
     },
     {
       "id": 20411878,
@@ -3848,6 +3848,48 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/20179545"
     },
     {
+      "id": 20687112,
+      "make": "FERRARI",
+      "model": "Roma",
+      "versionFullName": "Roma 3.9 V8 T",
+      "firstRegistrationYear": 2024,
+      "mileage": 590,
+      "price": 259000.0,
+      "horsePower": 620,
+      "transmissionType": "semi-automatic",
+      "conditionType": "used",
+      "createdDate": "2026-08-06T07:25:27.267Z",
+      "seller": {
+        "id": 60699,
+        "name": "B.I. Collection - Ferrari Zürich",
+        "city": "Urdorf-Zürich",
+        "zipCode": "8902"
+      },
+      "imageKey": "listing/112/20687112/1741401917.jpg",
+      "imageKeys": [
+        "listing/112/20687112/1741401917.jpg",
+        "listing/112/20687112/1913837551.jpg",
+        "listing/112/20687112/1851061142.jpg",
+        "listing/112/20687112/21393380.jpg",
+        "listing/112/20687112/305381418.jpg",
+        "listing/112/20687112/2145173751.jpg",
+        "listing/112/20687112/1268911285.jpg",
+        "listing/112/20687112/616768799.jpg",
+        "listing/112/20687112/1511241926.jpg",
+        "listing/112/20687112/1953112830.jpg",
+        "listing/112/20687112/218426770.jpg",
+        "listing/112/20687112/1726121359.jpg",
+        "listing/112/20687112/1798563383.jpg",
+        "listing/112/20687112/2129859873.jpg",
+        "listing/112/20687112/296031894.jpg",
+        "listing/112/20687112/786131644.jpg",
+        "listing/112/20687112/1339676427.jpg",
+        "listing/112/20687112/661385629.jpg",
+        "listing/112/20687112/1591170393.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/20687112"
+    },
+    {
       "id": 20963969,
       "make": "MASERATI",
       "model": "GRANTURISMO",
@@ -3924,48 +3966,6 @@
         "listing/410/20983410/1292562476.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/20983410"
-    },
-    {
-      "id": 20687112,
-      "make": "FERRARI",
-      "model": "Roma",
-      "versionFullName": "Roma 3.9 V8 T",
-      "firstRegistrationYear": 2024,
-      "mileage": 590,
-      "price": 259000.0,
-      "horsePower": 620,
-      "transmissionType": "semi-automatic",
-      "conditionType": "used",
-      "createdDate": "2026-08-06T07:25:27.267Z",
-      "seller": {
-        "id": 60699,
-        "name": "B.I. Collection - Ferrari Zürich",
-        "city": "Urdorf-Zürich",
-        "zipCode": "8902"
-      },
-      "imageKey": "listing/112/20687112/1741401917.jpg",
-      "imageKeys": [
-        "listing/112/20687112/1741401917.jpg",
-        "listing/112/20687112/1913837551.jpg",
-        "listing/112/20687112/1851061142.jpg",
-        "listing/112/20687112/21393380.jpg",
-        "listing/112/20687112/305381418.jpg",
-        "listing/112/20687112/2145173751.jpg",
-        "listing/112/20687112/1268911285.jpg",
-        "listing/112/20687112/616768799.jpg",
-        "listing/112/20687112/1511241926.jpg",
-        "listing/112/20687112/1953112830.jpg",
-        "listing/112/20687112/218426770.jpg",
-        "listing/112/20687112/1726121359.jpg",
-        "listing/112/20687112/1798563383.jpg",
-        "listing/112/20687112/2129859873.jpg",
-        "listing/112/20687112/296031894.jpg",
-        "listing/112/20687112/786131644.jpg",
-        "listing/112/20687112/1339676427.jpg",
-        "listing/112/20687112/661385629.jpg",
-        "listing/112/20687112/1591170393.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20687112"
     },
     {
       "id": 20095631,
@@ -4256,40 +4256,6 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/21001659"
     },
     {
-      "id": 20184234,
-      "make": "MERCEDES-BENZ",
-      "model": "G 63 AMG",
-      "versionFullName": "G 63 AMG Speedshift Plus G-Tronic",
-      "firstRegistrationYear": 2022,
-      "mileage": 100,
-      "price": 319000.0,
-      "horsePower": 585,
-      "transmissionType": "semi-automatic",
-      "conditionType": "new",
-      "createdDate": "2026-02-04T16:13:26.564Z",
-      "seller": {
-        "id": 60812,
-        "name": "B.I. Collection BE AG",
-        "city": "Feutersoey",
-        "zipCode": "3784"
-      },
-      "imageKey": "listing/234/20184234/661682384.JPG",
-      "imageKeys": [
-        "listing/234/20184234/661682384.JPG",
-        "listing/234/20184234/901235974.JPG",
-        "listing/234/20184234/1502645149.JPG",
-        "listing/234/20184234/1402771491.JPG",
-        "listing/234/20184234/1310868896.JPG",
-        "listing/234/20184234/844659136.JPG",
-        "listing/234/20184234/1506720404.JPG",
-        "listing/234/20184234/368408488.JPG",
-        "listing/234/20184234/1232004875.JPG",
-        "listing/234/20184234/400840981.JPG",
-        "listing/234/20184234/268685875.JPG"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20184234"
-    },
-    {
       "id": 20872476,
       "make": "FERRARI",
       "model": "812",
@@ -4326,6 +4292,40 @@
         "listing/476/20872476/1789163775.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/20872476"
+    },
+    {
+      "id": 20184234,
+      "make": "MERCEDES-BENZ",
+      "model": "G 63 AMG",
+      "versionFullName": "G 63 AMG Speedshift Plus G-Tronic",
+      "firstRegistrationYear": 2022,
+      "mileage": 100,
+      "price": 319000.0,
+      "horsePower": 585,
+      "transmissionType": "semi-automatic",
+      "conditionType": "new",
+      "createdDate": "2026-02-04T16:13:26.564Z",
+      "seller": {
+        "id": 60812,
+        "name": "B.I. Collection BE AG",
+        "city": "Feutersoey",
+        "zipCode": "3784"
+      },
+      "imageKey": "listing/234/20184234/661682384.JPG",
+      "imageKeys": [
+        "listing/234/20184234/661682384.JPG",
+        "listing/234/20184234/901235974.JPG",
+        "listing/234/20184234/1502645149.JPG",
+        "listing/234/20184234/1402771491.JPG",
+        "listing/234/20184234/1310868896.JPG",
+        "listing/234/20184234/844659136.JPG",
+        "listing/234/20184234/1506720404.JPG",
+        "listing/234/20184234/368408488.JPG",
+        "listing/234/20184234/1232004875.JPG",
+        "listing/234/20184234/400840981.JPG",
+        "listing/234/20184234/268685875.JPG"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/20184234"
     },
     {
       "id": 21001699,
