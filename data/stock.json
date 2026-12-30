@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-30T14:00:54.900669+00:00",
-  "count": 123,
+  "timestamp": "2026-12-30T21:11:03.041834+00:00",
+  "count": 124,
   "listings": [
     {
       "id": 20979905,
@@ -179,6 +179,43 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/20090535"
     },
     {
+      "id": 20221212,
+      "make": "MERCEDES-BENZ",
+      "model": "S 350",
+      "versionFullName": "S 350 d L 4Matic 9G-Tronic",
+      "firstRegistrationYear": 2016,
+      "mileage": 110000,
+      "price": 39900.0,
+      "horsePower": 258,
+      "transmissionType": "automatic",
+      "conditionType": "used",
+      "createdDate": "2026-02-18T14:11:39.961Z",
+      "seller": {
+        "id": 60812,
+        "name": "B.I. Collection BE AG",
+        "city": "Feutersoey",
+        "zipCode": "3784"
+      },
+      "imageKey": "listing/212/20221212/1611891982.jpg",
+      "imageKeys": [
+        "listing/212/20221212/1611891982.jpg",
+        "listing/212/20221212/952345098.jpg",
+        "listing/212/20221212/1660640023.jpg",
+        "listing/212/20221212/926339560.jpg",
+        "listing/212/20221212/1174299539.jpg",
+        "listing/212/20221212/922003293.jpg",
+        "listing/212/20221212/506521414.jpg",
+        "listing/212/20221212/843663428.jpg",
+        "listing/212/20221212/1940187365.jpg",
+        "listing/212/20221212/2067574411.jpg",
+        "listing/212/20221212/94625053.jpg",
+        "listing/212/20221212/1064772961.jpg",
+        "listing/212/20221212/644479319.jpg",
+        "listing/212/20221212/1868600509.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/20221212"
+    },
+    {
       "id": 20950845,
       "make": "JAGUAR",
       "model": "F-TYPE",
@@ -245,43 +282,6 @@
         "listing/520/11168520/958807069.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/11168520"
-    },
-    {
-      "id": 20221212,
-      "make": "MERCEDES-BENZ",
-      "model": "S 350",
-      "versionFullName": "S 350 d L 4Matic 9G-Tronic",
-      "firstRegistrationYear": 2016,
-      "mileage": 110000,
-      "price": 39900.0,
-      "horsePower": 258,
-      "transmissionType": "automatic",
-      "conditionType": "used",
-      "createdDate": "2026-02-18T14:11:39.961Z",
-      "seller": {
-        "id": 60812,
-        "name": "B.I. Collection BE AG",
-        "city": "Feutersoey",
-        "zipCode": "3784"
-      },
-      "imageKey": "listing/212/20221212/1611891982.jpg",
-      "imageKeys": [
-        "listing/212/20221212/1611891982.jpg",
-        "listing/212/20221212/952345098.jpg",
-        "listing/212/20221212/1660640023.jpg",
-        "listing/212/20221212/926339560.jpg",
-        "listing/212/20221212/1174299539.jpg",
-        "listing/212/20221212/922003293.jpg",
-        "listing/212/20221212/506521414.jpg",
-        "listing/212/20221212/843663428.jpg",
-        "listing/212/20221212/1940187365.jpg",
-        "listing/212/20221212/2067574411.jpg",
-        "listing/212/20221212/94625053.jpg",
-        "listing/212/20221212/1064772961.jpg",
-        "listing/212/20221212/644479319.jpg",
-        "listing/212/20221212/1868600509.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20221212"
     },
     {
       "id": 21111577,
@@ -386,41 +386,6 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/20694757"
     },
     {
-      "id": 20543800,
-      "make": "AUDI",
-      "model": "TT",
-      "versionFullName": "TT RS ROADSTER 2.5 TFSI QUATTRO S",
-      "firstRegistrationYear": 2018,
-      "mileage": 21500,
-      "price": 49900.0,
-      "horsePower": 400,
-      "transmissionType": "semi-automatic",
-      "conditionType": "used",
-      "createdDate": "2026-06-11T11:05:02.677Z",
-      "seller": {
-        "id": 60726,
-        "name": "B.I. Concierge Basel AG",
-        "city": "Basel",
-        "zipCode": "4058"
-      },
-      "imageKey": "listing/800/20543800/1890433822.jpg",
-      "imageKeys": [
-        "listing/800/20543800/1890433822.jpg",
-        "listing/800/20543800/1292949601.jpg",
-        "listing/800/20543800/401408987.jpg",
-        "listing/800/20543800/304176808.jpg",
-        "listing/800/20543800/1498767966.jpg",
-        "listing/800/20543800/1507852035.jpg",
-        "listing/800/20543800/544514514.jpg",
-        "listing/800/20543800/326108467.jpg",
-        "listing/800/20543800/279472133.jpg",
-        "listing/800/20543800/283379943.jpg",
-        "listing/800/20543800/1196798027.jpg",
-        "listing/800/20543800/616545867.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20543800"
-    },
-    {
       "id": 20529437,
       "make": "PUCH",
       "model": "G",
@@ -461,6 +426,41 @@
         "listing/437/20529437/917917397.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/20529437"
+    },
+    {
+      "id": 20543800,
+      "make": "AUDI",
+      "model": "TT",
+      "versionFullName": "TT RS ROADSTER 2.5 TFSI QUATTRO S",
+      "firstRegistrationYear": 2018,
+      "mileage": 21500,
+      "price": 49900.0,
+      "horsePower": 400,
+      "transmissionType": "semi-automatic",
+      "conditionType": "used",
+      "createdDate": "2026-06-11T11:05:02.677Z",
+      "seller": {
+        "id": 60726,
+        "name": "B.I. Concierge Basel AG",
+        "city": "Basel",
+        "zipCode": "4058"
+      },
+      "imageKey": "listing/800/20543800/1890433822.jpg",
+      "imageKeys": [
+        "listing/800/20543800/1890433822.jpg",
+        "listing/800/20543800/1292949601.jpg",
+        "listing/800/20543800/401408987.jpg",
+        "listing/800/20543800/304176808.jpg",
+        "listing/800/20543800/1498767966.jpg",
+        "listing/800/20543800/1507852035.jpg",
+        "listing/800/20543800/544514514.jpg",
+        "listing/800/20543800/326108467.jpg",
+        "listing/800/20543800/279472133.jpg",
+        "listing/800/20543800/283379943.jpg",
+        "listing/800/20543800/1196798027.jpg",
+        "listing/800/20543800/616545867.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/20543800"
     },
     {
       "id": 20966298,
@@ -1428,6 +1428,44 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/12331092"
     },
     {
+      "id": 20633758,
+      "make": "MASERATI",
+      "model": "GRANTURISMO",
+      "versionFullName": "GRANTURISMO SPORT MY2018 460PS",
+      "firstRegistrationYear": 2019,
+      "mileage": 19900,
+      "price": 89000.0,
+      "horsePower": 460,
+      "transmissionType": "automatic",
+      "conditionType": "used",
+      "createdDate": "2026-07-14T13:44:59.801Z",
+      "seller": {
+        "id": 105,
+        "name": "B.I. Collection BS AG",
+        "city": "Reinach BL",
+        "zipCode": "4153"
+      },
+      "imageKey": "listing/758/20633758/2112793466.jpg",
+      "imageKeys": [
+        "listing/758/20633758/2112793466.jpg",
+        "listing/758/20633758/1952354837.jpg",
+        "listing/758/20633758/1122295722.jpg",
+        "listing/758/20633758/1733196462.jpg",
+        "listing/758/20633758/861225590.jpg",
+        "listing/758/20633758/992790376.jpg",
+        "listing/758/20633758/1918560944.jpg",
+        "listing/758/20633758/586939800.jpg",
+        "listing/758/20633758/585985435.jpg",
+        "listing/758/20633758/1943348261.jpg",
+        "listing/758/20633758/1007537434.jpg",
+        "listing/758/20633758/833347075.jpg",
+        "listing/758/20633758/1153376661.jpg",
+        "listing/758/20633758/1041626693.jpg",
+        "listing/758/20633758/269514008.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/20633758"
+    },
+    {
       "id": 20734883,
       "make": "MASERATI",
       "model": "GRECALE",
@@ -1465,44 +1503,6 @@
         "listing/883/20734883/463850514.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/20734883"
-    },
-    {
-      "id": 20633758,
-      "make": "MASERATI",
-      "model": "GRANTURISMO",
-      "versionFullName": "GRANTURISMO SPORT MY2018 460PS",
-      "firstRegistrationYear": 2019,
-      "mileage": 19900,
-      "price": 89000.0,
-      "horsePower": 460,
-      "transmissionType": "automatic",
-      "conditionType": "used",
-      "createdDate": "2026-07-14T13:44:59.801Z",
-      "seller": {
-        "id": 105,
-        "name": "B.I. Collection BS AG",
-        "city": "Reinach BL",
-        "zipCode": "4153"
-      },
-      "imageKey": "listing/758/20633758/2112793466.jpg",
-      "imageKeys": [
-        "listing/758/20633758/2112793466.jpg",
-        "listing/758/20633758/1952354837.jpg",
-        "listing/758/20633758/1122295722.jpg",
-        "listing/758/20633758/1733196462.jpg",
-        "listing/758/20633758/861225590.jpg",
-        "listing/758/20633758/992790376.jpg",
-        "listing/758/20633758/1918560944.jpg",
-        "listing/758/20633758/586939800.jpg",
-        "listing/758/20633758/585985435.jpg",
-        "listing/758/20633758/1943348261.jpg",
-        "listing/758/20633758/1007537434.jpg",
-        "listing/758/20633758/833347075.jpg",
-        "listing/758/20633758/1153376661.jpg",
-        "listing/758/20633758/1041626693.jpg",
-        "listing/758/20633758/269514008.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20633758"
     },
     {
       "id": 20492852,
@@ -3837,45 +3837,6 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/20826602"
     },
     {
-      "id": 20983410,
-      "make": "MASERATI",
-      "model": "GRANTURISMO",
-      "versionFullName": "GRANTURISMO TROFEO MY2027 590PS",
-      "firstRegistrationYear": 2026,
-      "mileage": 100,
-      "price": 259000.0,
-      "horsePower": 590,
-      "transmissionType": "automatic",
-      "conditionType": "new",
-      "createdDate": "2026-11-11T14:33:53.239Z",
-      "seller": {
-        "id": 105,
-        "name": "B.I. Collection BS AG",
-        "city": "Reinach BL",
-        "zipCode": "4153"
-      },
-      "imageKey": "listing/410/20983410/1474564766.jpg",
-      "imageKeys": [
-        "listing/410/20983410/1474564766.jpg",
-        "listing/410/20983410/1440562664.jpg",
-        "listing/410/20983410/1365367428.jpg",
-        "listing/410/20983410/1375356405.jpg",
-        "listing/410/20983410/908355538.jpg",
-        "listing/410/20983410/7989166.jpg",
-        "listing/410/20983410/1120319862.jpg",
-        "listing/410/20983410/646877496.jpg",
-        "listing/410/20983410/762850668.jpg",
-        "listing/410/20983410/1236109673.jpg",
-        "listing/410/20983410/1390220383.jpg",
-        "listing/410/20983410/1263601860.jpg",
-        "listing/410/20983410/1243905744.jpg",
-        "listing/410/20983410/326960353.jpg",
-        "listing/410/20983410/622089490.jpg",
-        "listing/410/20983410/1292562476.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20983410"
-    },
-    {
       "id": 20963969,
       "make": "MASERATI",
       "model": "GRANTURISMO",
@@ -3915,46 +3876,82 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/20963969"
     },
     {
-      "id": 20687112,
+      "id": 20983410,
+      "make": "MASERATI",
+      "model": "GRANTURISMO",
+      "versionFullName": "GRANTURISMO TROFEO MY2027 590PS",
+      "firstRegistrationYear": 2026,
+      "mileage": 100,
+      "price": 259000.0,
+      "horsePower": 590,
+      "transmissionType": "automatic",
+      "conditionType": "new",
+      "createdDate": "2026-11-11T14:33:53.239Z",
+      "seller": {
+        "id": 105,
+        "name": "B.I. Collection BS AG",
+        "city": "Reinach BL",
+        "zipCode": "4153"
+      },
+      "imageKey": "listing/410/20983410/1474564766.jpg",
+      "imageKeys": [
+        "listing/410/20983410/1474564766.jpg",
+        "listing/410/20983410/1440562664.jpg",
+        "listing/410/20983410/1365367428.jpg",
+        "listing/410/20983410/1375356405.jpg",
+        "listing/410/20983410/908355538.jpg",
+        "listing/410/20983410/7989166.jpg",
+        "listing/410/20983410/1120319862.jpg",
+        "listing/410/20983410/646877496.jpg",
+        "listing/410/20983410/762850668.jpg",
+        "listing/410/20983410/1236109673.jpg",
+        "listing/410/20983410/1390220383.jpg",
+        "listing/410/20983410/1263601860.jpg",
+        "listing/410/20983410/1243905744.jpg",
+        "listing/410/20983410/326960353.jpg",
+        "listing/410/20983410/622089490.jpg",
+        "listing/410/20983410/1292562476.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/20983410"
+    },
+    {
+      "id": 20179545,
       "make": "FERRARI",
       "model": "Roma",
-      "versionFullName": "Roma 3.9 V8 T",
+      "versionFullName": "Roma Spider 3.9 V8 T",
       "firstRegistrationYear": 2024,
-      "mileage": 590,
+      "mileage": 7300,
       "price": 259000.0,
       "horsePower": 620,
       "transmissionType": "semi-automatic",
       "conditionType": "used",
-      "createdDate": "2026-08-06T07:25:27.267Z",
+      "createdDate": "2026-02-03T12:30:18.261Z",
       "seller": {
         "id": 60699,
         "name": "B.I. Collection - Ferrari Zürich",
         "city": "Urdorf-Zürich",
         "zipCode": "8902"
       },
-      "imageKey": "listing/112/20687112/1741401917.jpg",
+      "imageKey": "listing/545/20179545/324563419.jpg",
       "imageKeys": [
-        "listing/112/20687112/1741401917.jpg",
-        "listing/112/20687112/1913837551.jpg",
-        "listing/112/20687112/1851061142.jpg",
-        "listing/112/20687112/21393380.jpg",
-        "listing/112/20687112/305381418.jpg",
-        "listing/112/20687112/2145173751.jpg",
-        "listing/112/20687112/1268911285.jpg",
-        "listing/112/20687112/616768799.jpg",
-        "listing/112/20687112/1511241926.jpg",
-        "listing/112/20687112/1953112830.jpg",
-        "listing/112/20687112/218426770.jpg",
-        "listing/112/20687112/1726121359.jpg",
-        "listing/112/20687112/1798563383.jpg",
-        "listing/112/20687112/2129859873.jpg",
-        "listing/112/20687112/296031894.jpg",
-        "listing/112/20687112/786131644.jpg",
-        "listing/112/20687112/1339676427.jpg",
-        "listing/112/20687112/661385629.jpg",
-        "listing/112/20687112/1591170393.jpg"
+        "listing/545/20179545/324563419.jpg",
+        "listing/545/20179545/760308125.jpg",
+        "listing/545/20179545/829814705.jpg",
+        "listing/545/20179545/20622194.jpg",
+        "listing/545/20179545/1026517994.jpg",
+        "listing/545/20179545/1644832262.jpg",
+        "listing/545/20179545/903161505.jpg",
+        "listing/545/20179545/729646624.jpg",
+        "listing/545/20179545/696189.jpg",
+        "listing/545/20179545/38389044.jpg",
+        "listing/545/20179545/968182884.jpg",
+        "listing/545/20179545/1862491633.jpg",
+        "listing/545/20179545/1513614907.jpg",
+        "listing/545/20179545/1303948908.jpg",
+        "listing/545/20179545/202764648.jpg",
+        "listing/545/20179545/1070917362.jpg"
       ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20687112"
+      "listingUrl": "https://www.autoscout24.ch/de/d/20179545"
     },
     {
       "id": 20179545,
@@ -4596,6 +4593,44 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/20927325"
     },
     {
+      "id": 20078484,
+      "make": "FERRARI",
+      "model": "12Cilindri",
+      "versionFullName": "12 Cilindri",
+      "firstRegistrationYear": 2025,
+      "mileage": 11000,
+      "price": 435000.0,
+      "horsePower": 826,
+      "transmissionType": "semi-automatic",
+      "conditionType": "used",
+      "createdDate": "2025-12-18T10:28:13.435Z",
+      "seller": {
+        "id": 60699,
+        "name": "B.I. Collection - Ferrari Zürich",
+        "city": "Urdorf-Zürich",
+        "zipCode": "8902"
+      },
+      "imageKey": "listing/484/20078484/164330053.jpg",
+      "imageKeys": [
+        "listing/484/20078484/164330053.jpg",
+        "listing/484/20078484/1717761172.jpg",
+        "listing/484/20078484/1664816711.jpg",
+        "listing/484/20078484/215188506.jpg",
+        "listing/484/20078484/121927544.jpg",
+        "listing/484/20078484/401658673.jpg",
+        "listing/484/20078484/746844771.jpg",
+        "listing/484/20078484/877597798.jpg",
+        "listing/484/20078484/1586251709.jpg",
+        "listing/484/20078484/1889900721.jpg",
+        "listing/484/20078484/38331259.jpg",
+        "listing/484/20078484/1249286351.jpg",
+        "listing/484/20078484/951345060.jpg",
+        "listing/484/20078484/1099371481.jpg",
+        "listing/484/20078484/1777869364.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/20078484"
+    },
+    {
       "id": 21001405,
       "make": "FERRARI",
       "model": "12Cilindri",
@@ -4633,6 +4668,61 @@
         "listing/405/21001405/1386461750.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/21001405"
+    },
+    {
+      "id": 21115782,
+      "make": "PORSCHE",
+      "model": "911",
+      "versionFullName": "911 S/T",
+      "firstRegistrationYear": 2025,
+      "mileage": 3700,
+      "price": 449911.0,
+      "horsePower": 525,
+      "transmissionType": "manual",
+      "conditionType": "used",
+      "createdDate": "2026-12-30T16:00:54.839Z",
+      "seller": {
+        "id": 60812,
+        "name": "B.I. Collection BE AG",
+        "city": "Feutersoey",
+        "zipCode": "3784"
+      },
+      "imageKey": "listing/782/21115782/2005959236.jpg",
+      "imageKeys": [
+        "listing/782/21115782/2005959236.jpg",
+        "listing/782/21115782/3167618.jpg",
+        "listing/782/21115782/1378043207.jpg",
+        "listing/782/21115782/1887395145.jpg",
+        "listing/782/21115782/1422201834.jpg",
+        "listing/782/21115782/1317706629.jpg",
+        "listing/782/21115782/47073067.jpg",
+        "listing/782/21115782/391164340.jpg",
+        "listing/782/21115782/899742587.jpg",
+        "listing/782/21115782/1968601074.jpg",
+        "listing/782/21115782/558467602.jpg",
+        "listing/782/21115782/1530382740.jpg",
+        "listing/782/21115782/866416763.jpg",
+        "listing/782/21115782/969484878.jpg",
+        "listing/782/21115782/2051111084.jpg",
+        "listing/782/21115782/1617445482.jpg",
+        "listing/782/21115782/313647346.jpg",
+        "listing/782/21115782/87364745.jpg",
+        "listing/782/21115782/1154686285.jpg",
+        "listing/782/21115782/1166204279.jpg",
+        "listing/782/21115782/2137750280.jpg",
+        "listing/782/21115782/555390102.jpg",
+        "listing/782/21115782/125296218.jpg",
+        "listing/782/21115782/1061089619.jpg",
+        "listing/782/21115782/359655135.jpg",
+        "listing/782/21115782/1445149872.jpg",
+        "listing/782/21115782/1851493243.jpg",
+        "listing/782/21115782/1238841640.jpg",
+        "listing/782/21115782/725825438.jpg",
+        "listing/782/21115782/160684250.jpg",
+        "listing/782/21115782/1351358933.jpg",
+        "listing/782/21115782/469151252.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/21115782"
     },
     {
       "id": 20927516,
@@ -4727,44 +4817,6 @@
         "listing/256/21065256/1243608613.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/21065256"
-    },
-    {
-      "id": 20078484,
-      "make": "FERRARI",
-      "model": "12Cilindri",
-      "versionFullName": "12 Cilindri sofort verfügbar",
-      "firstRegistrationYear": 2025,
-      "mileage": 11000,
-      "price": 479000.0,
-      "horsePower": 826,
-      "transmissionType": "semi-automatic",
-      "conditionType": "used",
-      "createdDate": "2025-12-18T10:28:13.435Z",
-      "seller": {
-        "id": 60699,
-        "name": "B.I. Collection - Ferrari Zürich",
-        "city": "Urdorf-Zürich",
-        "zipCode": "8902"
-      },
-      "imageKey": "listing/484/20078484/164330053.jpg",
-      "imageKeys": [
-        "listing/484/20078484/164330053.jpg",
-        "listing/484/20078484/1717761172.jpg",
-        "listing/484/20078484/1664816711.jpg",
-        "listing/484/20078484/215188506.jpg",
-        "listing/484/20078484/121927544.jpg",
-        "listing/484/20078484/401658673.jpg",
-        "listing/484/20078484/746844771.jpg",
-        "listing/484/20078484/877597798.jpg",
-        "listing/484/20078484/1586251709.jpg",
-        "listing/484/20078484/1889900721.jpg",
-        "listing/484/20078484/38331259.jpg",
-        "listing/484/20078484/1249286351.jpg",
-        "listing/484/20078484/951345060.jpg",
-        "listing/484/20078484/1099371481.jpg",
-        "listing/484/20078484/1777869364.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20078484"
     },
     {
       "id": 20268311,
