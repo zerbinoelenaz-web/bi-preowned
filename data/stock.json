@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T17:15:27.119956+00:00",
+  "timestamp": "2027-01-01T23:27:23.954217+00:00",
   "count": 125,
   "listings": [
     {
@@ -386,41 +386,6 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/20694757"
     },
     {
-      "id": 20543800,
-      "make": "AUDI",
-      "model": "TT",
-      "versionFullName": "TT RS ROADSTER 2.5 TFSI QUATTRO S",
-      "firstRegistrationYear": 2018,
-      "mileage": 21500,
-      "price": 49900.0,
-      "horsePower": 400,
-      "transmissionType": "semi-automatic",
-      "conditionType": "used",
-      "createdDate": "2026-06-11T11:05:02.677Z",
-      "seller": {
-        "id": 60726,
-        "name": "B.I. Concierge Basel AG",
-        "city": "Basel",
-        "zipCode": "4058"
-      },
-      "imageKey": "listing/800/20543800/1890433822.jpg",
-      "imageKeys": [
-        "listing/800/20543800/1890433822.jpg",
-        "listing/800/20543800/1292949601.jpg",
-        "listing/800/20543800/401408987.jpg",
-        "listing/800/20543800/304176808.jpg",
-        "listing/800/20543800/1498767966.jpg",
-        "listing/800/20543800/1507852035.jpg",
-        "listing/800/20543800/544514514.jpg",
-        "listing/800/20543800/326108467.jpg",
-        "listing/800/20543800/279472133.jpg",
-        "listing/800/20543800/283379943.jpg",
-        "listing/800/20543800/1196798027.jpg",
-        "listing/800/20543800/616545867.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20543800"
-    },
-    {
       "id": 20529437,
       "make": "PUCH",
       "model": "G",
@@ -461,6 +426,41 @@
         "listing/437/20529437/917917397.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/20529437"
+    },
+    {
+      "id": 20543800,
+      "make": "AUDI",
+      "model": "TT",
+      "versionFullName": "TT RS ROADSTER 2.5 TFSI QUATTRO S",
+      "firstRegistrationYear": 2018,
+      "mileage": 21500,
+      "price": 49900.0,
+      "horsePower": 400,
+      "transmissionType": "semi-automatic",
+      "conditionType": "used",
+      "createdDate": "2026-06-11T11:05:02.677Z",
+      "seller": {
+        "id": 60726,
+        "name": "B.I. Concierge Basel AG",
+        "city": "Basel",
+        "zipCode": "4058"
+      },
+      "imageKey": "listing/800/20543800/1890433822.jpg",
+      "imageKeys": [
+        "listing/800/20543800/1890433822.jpg",
+        "listing/800/20543800/1292949601.jpg",
+        "listing/800/20543800/401408987.jpg",
+        "listing/800/20543800/304176808.jpg",
+        "listing/800/20543800/1498767966.jpg",
+        "listing/800/20543800/1507852035.jpg",
+        "listing/800/20543800/544514514.jpg",
+        "listing/800/20543800/326108467.jpg",
+        "listing/800/20543800/279472133.jpg",
+        "listing/800/20543800/283379943.jpg",
+        "listing/800/20543800/1196798027.jpg",
+        "listing/800/20543800/616545867.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/20543800"
     },
     {
       "id": 20966298,
@@ -820,44 +820,6 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/20962250"
     },
     {
-      "id": 12715365,
-      "make": "MASERATI",
-      "model": "GRECALE",
-      "versionFullName": "GRECALE 2.0 MHEV MODENA MY25 330PS",
-      "firstRegistrationYear": 2024,
-      "mileage": 33000,
-      "price": 66000.0,
-      "horsePower": 330,
-      "transmissionType": "automatic",
-      "conditionType": "used",
-      "createdDate": "2025-08-29T08:40:53.628Z",
-      "seller": {
-        "id": 105,
-        "name": "B.I. Collection BS AG",
-        "city": "Reinach BL",
-        "zipCode": "4153"
-      },
-      "imageKey": "listing/365/12715365/1387840166.jpg",
-      "imageKeys": [
-        "listing/365/12715365/1387840166.jpg",
-        "listing/365/12715365/488267308.jpg",
-        "listing/365/12715365/582361407.jpg",
-        "listing/365/12715365/32770939.jpg",
-        "listing/365/12715365/1083494060.jpg",
-        "listing/365/12715365/1991888284.jpg",
-        "listing/365/12715365/1296218083.jpg",
-        "listing/365/12715365/1638666922.jpg",
-        "listing/365/12715365/668488296.jpg",
-        "listing/365/12715365/1322447799.jpg",
-        "listing/365/12715365/570978465.jpg",
-        "listing/365/12715365/723630535.jpg",
-        "listing/365/12715365/293980206.jpg",
-        "listing/365/12715365/1015383482.jpg",
-        "listing/365/12715365/332335704.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/12715365"
-    },
-    {
       "id": 12661047,
       "make": "MASERATI",
       "model": "GRECALE",
@@ -895,6 +857,44 @@
         "listing/47/12661047/1323893043.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/12661047"
+    },
+    {
+      "id": 12715365,
+      "make": "MASERATI",
+      "model": "GRECALE",
+      "versionFullName": "GRECALE 2.0 MHEV MODENA MY25 330PS",
+      "firstRegistrationYear": 2024,
+      "mileage": 33000,
+      "price": 66000.0,
+      "horsePower": 330,
+      "transmissionType": "automatic",
+      "conditionType": "used",
+      "createdDate": "2025-08-29T08:40:53.628Z",
+      "seller": {
+        "id": 105,
+        "name": "B.I. Collection BS AG",
+        "city": "Reinach BL",
+        "zipCode": "4153"
+      },
+      "imageKey": "listing/365/12715365/1387840166.jpg",
+      "imageKeys": [
+        "listing/365/12715365/1387840166.jpg",
+        "listing/365/12715365/488267308.jpg",
+        "listing/365/12715365/582361407.jpg",
+        "listing/365/12715365/32770939.jpg",
+        "listing/365/12715365/1083494060.jpg",
+        "listing/365/12715365/1991888284.jpg",
+        "listing/365/12715365/1296218083.jpg",
+        "listing/365/12715365/1638666922.jpg",
+        "listing/365/12715365/668488296.jpg",
+        "listing/365/12715365/1322447799.jpg",
+        "listing/365/12715365/570978465.jpg",
+        "listing/365/12715365/723630535.jpg",
+        "listing/365/12715365/293980206.jpg",
+        "listing/365/12715365/1015383482.jpg",
+        "listing/365/12715365/332335704.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/12715365"
     },
     {
       "id": 20524652,
@@ -1278,44 +1278,6 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/20781997"
     },
     {
-      "id": 21019418,
-      "make": "MERCEDES-BENZ",
-      "model": "S 500",
-      "versionFullName": "S 500 Cabriolet 9G-Tronic",
-      "firstRegistrationYear": 2016,
-      "mileage": 39000,
-      "price": 79900.0,
-      "horsePower": 455,
-      "transmissionType": "automatic",
-      "conditionType": "used",
-      "createdDate": "2026-11-24T17:09:45.69Z",
-      "seller": {
-        "id": 60812,
-        "name": "B.I. Collection BE AG",
-        "city": "Feutersoey",
-        "zipCode": "3784"
-      },
-      "imageKey": "listing/418/21019418/1638805327.jpg",
-      "imageKeys": [
-        "listing/418/21019418/1638805327.jpg",
-        "listing/418/21019418/1421435879.jpg",
-        "listing/418/21019418/2099847921.jpg",
-        "listing/418/21019418/2099231646.jpg",
-        "listing/418/21019418/1520754740.jpg",
-        "listing/418/21019418/1799983474.jpg",
-        "listing/418/21019418/1771636712.jpg",
-        "listing/418/21019418/351475437.jpg",
-        "listing/418/21019418/630786430.jpg",
-        "listing/418/21019418/1409832738.jpg",
-        "listing/418/21019418/231995036.jpg",
-        "listing/418/21019418/1236033369.jpg",
-        "listing/418/21019418/1367213089.jpg",
-        "listing/418/21019418/617603150.jpg",
-        "listing/418/21019418/1962786330.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/21019418"
-    },
-    {
       "id": 20867178,
       "make": "PORSCHE",
       "model": "TAYCAN",
@@ -1352,6 +1314,44 @@
         "listing/178/20867178/960257077.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/20867178"
+    },
+    {
+      "id": 21019418,
+      "make": "MERCEDES-BENZ",
+      "model": "S 500",
+      "versionFullName": "S 500 Cabriolet 9G-Tronic",
+      "firstRegistrationYear": 2016,
+      "mileage": 39000,
+      "price": 79900.0,
+      "horsePower": 455,
+      "transmissionType": "automatic",
+      "conditionType": "used",
+      "createdDate": "2026-11-24T17:09:45.69Z",
+      "seller": {
+        "id": 60812,
+        "name": "B.I. Collection BE AG",
+        "city": "Feutersoey",
+        "zipCode": "3784"
+      },
+      "imageKey": "listing/418/21019418/1638805327.jpg",
+      "imageKeys": [
+        "listing/418/21019418/1638805327.jpg",
+        "listing/418/21019418/1421435879.jpg",
+        "listing/418/21019418/2099847921.jpg",
+        "listing/418/21019418/2099231646.jpg",
+        "listing/418/21019418/1520754740.jpg",
+        "listing/418/21019418/1799983474.jpg",
+        "listing/418/21019418/1771636712.jpg",
+        "listing/418/21019418/351475437.jpg",
+        "listing/418/21019418/630786430.jpg",
+        "listing/418/21019418/1409832738.jpg",
+        "listing/418/21019418/231995036.jpg",
+        "listing/418/21019418/1236033369.jpg",
+        "listing/418/21019418/1367213089.jpg",
+        "listing/418/21019418/617603150.jpg",
+        "listing/418/21019418/1962786330.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/21019418"
     },
     {
       "id": 12508253,
@@ -1471,6 +1471,44 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/12331092"
     },
     {
+      "id": 20633758,
+      "make": "MASERATI",
+      "model": "GRANTURISMO",
+      "versionFullName": "GRANTURISMO SPORT MY2018 460PS",
+      "firstRegistrationYear": 2019,
+      "mileage": 19900,
+      "price": 89000.0,
+      "horsePower": 460,
+      "transmissionType": "automatic",
+      "conditionType": "used",
+      "createdDate": "2026-07-14T13:44:59.801Z",
+      "seller": {
+        "id": 105,
+        "name": "B.I. Collection BS AG",
+        "city": "Reinach BL",
+        "zipCode": "4153"
+      },
+      "imageKey": "listing/758/20633758/2112793466.jpg",
+      "imageKeys": [
+        "listing/758/20633758/2112793466.jpg",
+        "listing/758/20633758/1952354837.jpg",
+        "listing/758/20633758/1122295722.jpg",
+        "listing/758/20633758/1733196462.jpg",
+        "listing/758/20633758/861225590.jpg",
+        "listing/758/20633758/992790376.jpg",
+        "listing/758/20633758/1918560944.jpg",
+        "listing/758/20633758/586939800.jpg",
+        "listing/758/20633758/585985435.jpg",
+        "listing/758/20633758/1943348261.jpg",
+        "listing/758/20633758/1007537434.jpg",
+        "listing/758/20633758/833347075.jpg",
+        "listing/758/20633758/1153376661.jpg",
+        "listing/758/20633758/1041626693.jpg",
+        "listing/758/20633758/269514008.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/20633758"
+    },
+    {
       "id": 20734883,
       "make": "MASERATI",
       "model": "GRECALE",
@@ -1508,44 +1546,6 @@
         "listing/883/20734883/463850514.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/20734883"
-    },
-    {
-      "id": 20633758,
-      "make": "MASERATI",
-      "model": "GRANTURISMO",
-      "versionFullName": "GRANTURISMO SPORT MY2018 460PS",
-      "firstRegistrationYear": 2019,
-      "mileage": 19900,
-      "price": 89000.0,
-      "horsePower": 460,
-      "transmissionType": "automatic",
-      "conditionType": "used",
-      "createdDate": "2026-07-14T13:44:59.801Z",
-      "seller": {
-        "id": 105,
-        "name": "B.I. Collection BS AG",
-        "city": "Reinach BL",
-        "zipCode": "4153"
-      },
-      "imageKey": "listing/758/20633758/2112793466.jpg",
-      "imageKeys": [
-        "listing/758/20633758/2112793466.jpg",
-        "listing/758/20633758/1952354837.jpg",
-        "listing/758/20633758/1122295722.jpg",
-        "listing/758/20633758/1733196462.jpg",
-        "listing/758/20633758/861225590.jpg",
-        "listing/758/20633758/992790376.jpg",
-        "listing/758/20633758/1918560944.jpg",
-        "listing/758/20633758/586939800.jpg",
-        "listing/758/20633758/585985435.jpg",
-        "listing/758/20633758/1943348261.jpg",
-        "listing/758/20633758/1007537434.jpg",
-        "listing/758/20633758/833347075.jpg",
-        "listing/758/20633758/1153376661.jpg",
-        "listing/758/20633758/1041626693.jpg",
-        "listing/758/20633758/269514008.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20633758"
     },
     {
       "id": 20492852,
@@ -3880,45 +3880,6 @@
       "listingUrl": "https://www.autoscout24.ch/de/d/20826602"
     },
     {
-      "id": 20963969,
-      "make": "MASERATI",
-      "model": "GRANTURISMO",
-      "versionFullName": "GRANTURISMO TROFEO MY2027 590PS",
-      "firstRegistrationYear": 2026,
-      "mileage": 100,
-      "price": 259000.0,
-      "horsePower": 590,
-      "transmissionType": "automatic",
-      "conditionType": "new",
-      "createdDate": "2026-11-04T15:01:21.195Z",
-      "seller": {
-        "id": 105,
-        "name": "B.I. Collection BS AG",
-        "city": "Reinach BL",
-        "zipCode": "4153"
-      },
-      "imageKey": "listing/969/20963969/455408697.jpg",
-      "imageKeys": [
-        "listing/969/20963969/455408697.jpg",
-        "listing/969/20963969/577579030.jpg",
-        "listing/969/20963969/1869933730.jpg",
-        "listing/969/20963969/674014930.jpg",
-        "listing/969/20963969/1439967274.jpg",
-        "listing/969/20963969/1696271653.jpg",
-        "listing/969/20963969/939189559.jpg",
-        "listing/969/20963969/1894800152.jpg",
-        "listing/969/20963969/850908415.jpg",
-        "listing/969/20963969/2032218810.jpg",
-        "listing/969/20963969/1762302543.jpg",
-        "listing/969/20963969/1019095133.jpg",
-        "listing/969/20963969/1518809693.jpg",
-        "listing/969/20963969/707395961.jpg",
-        "listing/969/20963969/1345864069.jpg",
-        "listing/969/20963969/641057566.jpg"
-      ],
-      "listingUrl": "https://www.autoscout24.ch/de/d/20963969"
-    },
-    {
       "id": 20983410,
       "make": "MASERATI",
       "model": "GRANTURISMO",
@@ -3956,6 +3917,45 @@
         "listing/410/20983410/1292562476.jpg"
       ],
       "listingUrl": "https://www.autoscout24.ch/de/d/20983410"
+    },
+    {
+      "id": 20963969,
+      "make": "MASERATI",
+      "model": "GRANTURISMO",
+      "versionFullName": "GRANTURISMO TROFEO MY2027 590PS",
+      "firstRegistrationYear": 2026,
+      "mileage": 100,
+      "price": 259000.0,
+      "horsePower": 590,
+      "transmissionType": "automatic",
+      "conditionType": "new",
+      "createdDate": "2026-11-04T15:01:21.195Z",
+      "seller": {
+        "id": 105,
+        "name": "B.I. Collection BS AG",
+        "city": "Reinach BL",
+        "zipCode": "4153"
+      },
+      "imageKey": "listing/969/20963969/455408697.jpg",
+      "imageKeys": [
+        "listing/969/20963969/455408697.jpg",
+        "listing/969/20963969/577579030.jpg",
+        "listing/969/20963969/1869933730.jpg",
+        "listing/969/20963969/674014930.jpg",
+        "listing/969/20963969/1439967274.jpg",
+        "listing/969/20963969/1696271653.jpg",
+        "listing/969/20963969/939189559.jpg",
+        "listing/969/20963969/1894800152.jpg",
+        "listing/969/20963969/850908415.jpg",
+        "listing/969/20963969/2032218810.jpg",
+        "listing/969/20963969/1762302543.jpg",
+        "listing/969/20963969/1019095133.jpg",
+        "listing/969/20963969/1518809693.jpg",
+        "listing/969/20963969/707395961.jpg",
+        "listing/969/20963969/1345864069.jpg",
+        "listing/969/20963969/641057566.jpg"
+      ],
+      "listingUrl": "https://www.autoscout24.ch/de/d/20963969"
     },
     {
       "id": 20179545,
